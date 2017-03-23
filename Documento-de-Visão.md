@@ -42,13 +42,15 @@ Corretores de seguro normalmente irão utilizar o sistema em desktops para reali
 ## Descrição do Produto
 
 ### Necessidades e Funcionalidades
-| Necessidade        | Prioridade | Funcionalidades | Entrega |
-|--------------------|:----------:|-----------------|--------:|
-| Gerenciar clientes |            |                 |         |
-| Gerenciar seguros  |            |                 |         |
-| Alerta vencimento  |            |                 |         |
+| Necessidade              | Prioridade | Funcionalidades | Entrega |
+|--------------------------|:----------:|-----------------|--------:|
+| Gerenciar clientes       |            |                 |         |
+| Gerenciar seguros        |            |                 |         |
+| Alerta vencimento        |            |                 |         |
+| Autenticação de usuários |            |                 |         |
 
 ## Outros Requisitos
-| Requisito               | Prioridade | Entrega |
-|-------------------------|:----------:|--------:|
-| Publicação no servidor  | Alta       | 2 etapa |
+| Requisito                           | Prioridade | Entrega |
+|-------------------------------------|:----------:|--------:|
+| Publicação no servidor              | Alta       | 2 etapa |
+| APIs JSON para acesso aos recursos  | Alta       | 3 etapa |
