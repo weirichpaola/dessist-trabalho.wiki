@@ -1,2 +1,2 @@
-## [Iniciação] (https://github.com/weirichpaola/dessist-trabalho/wiki/Fase-de-Inicia%C3%A7%C3%A3o)
-[Documento de Visão](https://github.com/weirichpaola/dessist-trabalho/wiki/Documento-de-Vis%C3%A3o#documento-de-vis%C3%A3o)
+**Iniciação**
+[Documento de Visão](Documento-de-Visão)
