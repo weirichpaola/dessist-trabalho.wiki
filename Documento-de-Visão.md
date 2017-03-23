@@ -24,11 +24,24 @@ Impacto: O principal impacto é a necessidade do corretor de seguros de ir até 
 ## Descrições dos _Stakeholders_
 
 ### Resumo dos _Stakeholders_
+1. Corretor de Seguros
+* Acessar e gerenciar os dados cadastrais e de seguros dos clientes
+* Acessar as requisições de cotação de seguro enviadas por atuais ou novos clientes
+* Consultar dados de faturamento relacionados as comissões dos seguros
+
+2. Cliente
+* Criar e enviar requisições de cotação
+* Consultar situação dos seguros vigentes e cotações
 
 ### Ambiente do Usuário
+
+O acesso ao sistema ocorrerá inicialmente somente através de navegadores de internet em computadores ou dispositivos móveis. No futuro pode ser desenvolvidos aplicativos específicos para plataformas.
+
+Corretores de seguro normalmente irão utilizar o sistema em desktops para realizar a manutenção dos dados dos clientes. Esporadicamente corretores podem precisar acessar o site pelo celular com o objetivo de obter informações rapidamente.
 
 ## Descrição do Produto
 
 ### Necessidades e Funcionalidades
+
 
 ## Outros Requisitos
