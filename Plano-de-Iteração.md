@@ -8,7 +8,7 @@ Durante as três iteração do processo de _Inception_ espera-se:
 * Iniciar desenvolvimento da arquitetura do sistema
 * Preparar o ambiente de desenvolvimento
 
-## Problemas a serem resolvidos
+## _Issues_
 * Definição da arquitetura do sistema
 
 ## Critério de Avaliação
