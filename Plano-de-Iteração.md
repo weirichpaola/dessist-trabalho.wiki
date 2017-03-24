@@ -18,6 +18,7 @@ Durante as três iteração do processo de _Inception_ espera-se:
 
 ## Avaliação (pós-iteração)
 |**Alvo**|Toda _Inception_|
+|--------|---|
 |**Data**|10/04|
 |**Participantes**|Analista, Arquiteto, Gerente de Projeto|
 |**Status do projeto**| (a ser avaliado)|
