@@ -42,15 +42,22 @@ Corretores de seguro normalmente irão utilizar o sistema em desktops para reali
 ## Descrição do Produto
 
 ### Necessidades e Funcionalidades
-| Necessidade              | Prioridade | Funcionalidades | Entrega |
-|--------------------------|:----------:|-----------------|--------:|
-| Gerenciar clientes       |            |                 |         |
-| Gerenciar seguros        |            |                 |         |
-| Alerta vencimento        |            |                 |         |
-| Autenticação de usuários |            |                 |         |
+| Necessidade                | Prioridade | Funcionalidade | Entrega |
+|----------------------------|:----------:|-----------------|--------:|
+| Gerenciar clientes         | Alta       | CRUD de clientes | marco 2 |
+| Gerenciar seguros          | Alta       | CRUD de seguros por cliente | marco 2 |
+| Alerta vencimento          | Média      | Alerta para o corretor sobre vencimento de seguros e CNHs| marco 3 |
+| Autenticação de corretores | Alta       | Autenticar como corretor em página de login única | marco 2         |
+| Autenticação de clientes  | Alta       | Autenticar como cliente em página de login única | marco 2 |
+| Envio de cotação          | Média      | Formulário para envio de cotação | marco 3 |
+| Acompanhamento de seguros vigentes      | Alta       |  Tela para visualização de seguros do segurado | marco 3 |
+| Acompanhamento de cotações em progresso | Alta       | Tela para visualização de cotações em progresso | marco 3 |
+| Emails automaticos         | Baixa      | Envio automatico de emails sobre vencimentos de seguro e CNH | após marco 3 |
+| Email de contato | Média| Formulário para contato via email | marco 3 |
+| Chat de contato            | Baixa | Chat na página para contato direto com a empresa | após marco 3 |
 
 ## Outros Requisitos
 | Requisito                           | Prioridade | Entrega |
 |-------------------------------------|:----------:|--------:|
-| Publicação no servidor              | Alta       | 2 etapa |
-| APIs JSON para acesso aos recursos  | Alta       | 3 etapa |
+| Publicação no servidor              | Alta       | marco 2 |
+| APIs JSON para acesso aos recursos  | Alta       | marco 3 |
