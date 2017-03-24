@@ -17,11 +17,9 @@ Durante as três iteração do processo de _Inception_ espera-se:
 * Arquitetura parcialmente definida e alinhada com os membros da equipe 
 
 ## Avaliação (pós-iteração)
-|---|---|
-|**Alvo**|Toda fase de iniciação|
-|**Data**|10/04|
-|**Participantes**|Analista, Arquiteto, Gerente de Projeto|
-|**Status do projeto**| (a ser avaliado)|
+|**Alvo**|**Data**|**Participantes**|**Status do projeto**| 
+|---|---|---|---|
+|Toda fase de iniciação|10/04|Analista, Arquiteto, Gerente de Projeto|(a ser avaliado)|
 
 
 
