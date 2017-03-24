@@ -60,4 +60,4 @@ Corretores de seguro normalmente irão utilizar o sistema em desktops para reali
 | Requisito                           | Prioridade | Entrega |
 |-------------------------------------|:----------:|--------:|
 | Publicação no servidor              | Alta       | marco 2 |
-| APIs JSON para acesso aos recursos  | Alta       | marco 3 |
+| APIs JSON REST para acesso aos recursos  | Alta       | marco 3 |
