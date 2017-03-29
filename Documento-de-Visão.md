@@ -57,8 +57,8 @@ Corretores de seguro normalmente irão utilizar o sistema em desktops para reali
 |011| Chat de contato            | Baixa | Chat na página para contato direto com a empresa | após marco 3 |
 
 ## Outros Requisitos
-| Requisito                                | Prioridade |Classificação| Entrega |
-|------------------------------------------|:----------:|---|--------:|
-| Sistema Web                              | Alta       |   | marco 2 |
-| Deployment em servidores da Heroku       | Alta       |   | marco 2 |
-| APIs JSON REST para acesso aos recursos  | Alta       |   | marco 3 |
+|Código| Requisito                                | Prioridade | Entrega |
+|------|------------------------------------------|:----------:|--------:|
+|001   | Sistema Web                              | Alta       | marco 2 |
+|002   | Deployment em servidores da Heroku       | Alta       | marco 2 |
+|003   | APIs JSON REST para acesso aos recursos  | Alta       | marco 3 |
