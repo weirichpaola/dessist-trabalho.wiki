@@ -65,3 +65,4 @@ O sistema deve ser acessível via navegadores de internet.
 ### RNF002 - Acesso a recursos
 O sistema deve disponibilizar o acesso aos recursos através de APIs JSON REST.
 
+## Regras de Negócio
