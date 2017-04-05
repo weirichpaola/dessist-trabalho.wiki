@@ -1,0 +1,22 @@
+# SegManager
+## Introdução
+O plano de projeto descreve os componentes do projeto, forma de trabalho e tecnologias utilizadas para controle de versão e documentação. Os objetivos, práticas e medidas do projeto também estão descritas neste plano.
+
+## Organização de Projeto
+Os membros do projeto são: Analista e desenvolvedor - Gustavo Kath, Arquiteto - Nelson Cardoso, Gerente de Projeto - Paola Salvador, Testador - Cristian Madrid. O planejamento das iterações está sendo realizado integralmente no Github, contendo os códigos, documentação e quadro de tarefas. Os integrantes utilizam email e messenger para comunicação, além dos horários de aula (terças e quintas das 21:15h às 22:45h).
+
+## Práticas e Medidas
+O desenvolvimento será realizado integralmente baseado em OpenUP, que é uma métodologia iterativa e incremental, logo, tem-se entregas a cada iteração. As fases são: iniciação, elaboração, construção e transição. Atualmente, o projeto encontra-se em fase de iniciação. O desenvolvimento iterativo é separado em tarefas, cada tarefa contém o tempo necessário para ser desenvolvida e o integrante responsável pela mesma. Todas as tarefas devem estar no quadro "Projects" no github. Ao fim de cada iteração é necessário ter entregáveis, sendo eles, a partir da fase de elaboração, código funcional.
+
+## Milestones e objetivos
+| Iteração| Objetivos principais|Milestone |
+|---|---|---|
+|Elaboração| Eliminar risco 4: Indisponibilidade de infraestrutura; Componentes aprenderem linguagem utilizada;
+CRUD clientes; CRUD seguros; Autenticação de clientes e corretores     | Marco 2: 12/04 - 23/05|
+|Construção | Acompanhamento de seguros vigentes; acompanhamento de cotações em projeto; Testes| Marco 3: 24/05 - 04/07 |
+
+## Implantação
+O software estará disponível em um servidor local.
+
+## Lições Aprendidas
+É importante manter a comunicação com o time, pelo menos, duas vezes por semana. Os planejamentos devem sempre ser feitos de modo que um integrante não ficará significativamente mais ocupado que outros, deve haver um equilíbrio e, apesar de papéis distintos, todos componentes devem estar a par do que está acontecendo nas partes do projeto, de modo que, no caso de perda de integrante a substituição é mais suave.
