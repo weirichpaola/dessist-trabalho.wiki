@@ -3,4 +3,5 @@
 - [Documento de Visão](Documento-de-Visão)  
 - [Plano de Iteração](Plano-de-Iteração)
 - [Especificação dos Requisitos do Sistema](Especificação-dos-Requisitos-do-Sistema)
-- [Glosário](Glosário)
+- [Glossário](Glossário)
+- [Riscos do Projeto](Riscos do Projeto)
