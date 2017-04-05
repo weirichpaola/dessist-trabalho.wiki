@@ -1,3 +1,6 @@
 # Fase de Iniciação
 
-- [Documento de Visão](https://github.com/weirichpaola/dessist-trabalho/wiki/Documento-de-Vis%C3%A3o#documento-de-vis%C3%A3o)
+- [Documento de Visão](Documento-de-Visão)  
+- [Plano de Iteração](Plano-de-Iteração)
+- [Especificação dos Requisitos do Sistema](Especificação-dos-Requisitos-do-Sistema)
+- [Glosário](Glosário)
