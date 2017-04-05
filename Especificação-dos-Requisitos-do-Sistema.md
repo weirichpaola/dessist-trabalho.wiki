@@ -65,4 +65,13 @@ O sistema deve ser acessível via navegadores de internet.
 ### RNF002 - Acesso a recursos
 O sistema deve disponibilizar o acesso aos recursos através de APIs JSON REST.
 
+### RNF003 - Segurança
+O sistema deverá possuir níveis de segurança, configurados através de usuários e perfis.
+
+### RNF004 - Arquitetura
+O sistema deve ser dividido em camadas para desacoplamento de responsabilidades.
+
+### RNF005 - Implementação
+O sistema deve ser desenvolvido em Java e utilizando um banco de dados relacional.
+
 ## Regras de Negócio
