@@ -1,4 +1,4 @@
-[Glosário](Glosário)
+[Glossário](Glosário)
 
 **Iniciação**  
 [Documento de Visão](Documento-de-Visão)  
