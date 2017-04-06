@@ -74,4 +74,7 @@ O sistema deve ser dividido em camadas para desacoplamento de responsabilidades.
 ### RNF005 - Implementação
 O sistema deve ser desenvolvido em Java e utilizando um banco de dados relacional.
 
+### RNF006 - Qualidade
+O sistema deve ser possuir testes unitários cobrindo, no mínimo, os requisitos mais importantes.
+
 ## Regras de Negócio
