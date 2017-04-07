@@ -1,15 +1,15 @@
 # Casos de Uso
 
 ### UC01: Criar segurado
-Como um corretor de seguros
-Eu desejo ter a possiblidade de adicionar um novo usuário não existete no sistema
+Como um corretor de seguros  
+Eu desejo ter a possiblidade de adicionar um novo usuário não existete no sistema  
 
 #### Cenários
-Dado que o segurado X não está registrado no sistema  
-Quando o corretor de seguros adiciona o segurado X  
-Então o corretor receber uma menssagem de sucesso  
+Dado que o segurado X não está registrado no sistema    
+Quando o corretor de seguros adiciona o segurado X    
+Então o corretor receber uma menssagem de sucesso    
 
-Dado que o segurado X já está cadastrado no sistema  
+Dado que o segurado X já está cadastrado no sistema    
 Quando o corretor tenta adicionar o segurado X  
 Então o corretor deve ver a menssagem de erro "Segurado já cadastrado".  
 
@@ -145,28 +145,28 @@ Como um segurado
 Eu desejo que o sistema apresente as funcionalidade de segrado quando eu informar meu login e senha
 
 #### Cenários
-Dado que o corretor possui login no sistema
-Quando o corretor informa o login e a senha
-Então ele é redirecionado para a área do corretor
+Dado que o corretor possui login no sistema  
+Quando o corretor informa o login e a senha  
+Então ele é redirecionado para a área do corretor  
 
-Dado que o segurado possui login no sistema
-Quando o segurado informa o login e senha
-Então o ele é redirecionado para a área do segurado
+Dado que o segurado possui login no sistema  
+Quando o segurado informa o login e senha  
+Então o ele é redirecionado para a área do segurado  
 
-Dado que o corretor não possui login no sistema
-Quanod ele informa login ou senha invalidos
-Então uma mensagem de erro é informada
+Dado que o corretor não possui login no sistema  
+Quanod ele informa login ou senha invalidos  
+Então uma mensagem de erro é informada  
 
-Dado que o um usuário possui login no sitema
-Quando ele informa o login ou a senha incorrta
-Então uma mensagem de erro é informada
+Dado que o um usuário possui login no sitema  
+Quando ele informa o login ou a senha incorrta  
+Então uma mensagem de erro é informada  
 
 ***
 
 ### UC12: Enviar email de contato pelo site
-Como segurado ou possível cliente
+Como segurado ou possível cliente  
 Eu desejo enviar um email de contato para o corretor de seguros através do site/sistema sem estar autenticado
 
 #### Cenários
-Quando eu envio uma mensagem de contato pelo site
-Então o corretor recebe esta mensagen
+Quando eu envio uma mensagem de contato pelo site  
+Então o corretor recebe esta mensagem  
