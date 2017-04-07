@@ -123,5 +123,15 @@ Dado que o segurado X posssui um seguro adicionado incorretamente
 Quando o corretor clica em deletar seguro  
 Então o seguro não pode mais ser visualizado no sistema  
 
+***
 
+### UC10: Atualizar seguro
+Como corretor de seguros  
+Eu desejo atualizar o seguro de um segurado
+
+#### Cenários
+Dado que o segurado X possui um seguro  
+E o corretor está visualizando os dados do seguro  
+Quando o corretor clica em editar  
+Então é possivel editar os dados do seguro
 
