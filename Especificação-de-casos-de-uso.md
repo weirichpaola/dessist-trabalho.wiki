@@ -30,7 +30,7 @@ Então os dados do segurado X devem ser mostrados ao corretor
 Como corretor de seguros  
 Eu desejo ter a possibilidade de buscar os segurados registardos por CPF, RG, nome e sobrenome  
 
-### Cenários
+#### Cenários
 Dado que o segurado X já está cadastrado no sistema  
 Quando o corretor pesquisa pelo CPF do segurado X  
 Então uma lista com o segurado X presente deve ser mostrada  
@@ -38,5 +38,90 @@ Então uma lista com o segurado X presente deve ser mostrada
 Dado que existem 2 segurados com o mesmo nome  
 Quando o corretor pesquisa pelo nome do segurado  
 Então uma lista contentdo os 2 segurados deve ser exibida  
+
+***
+
+### UC04: Remover segurado
+Como um corretor  
+Eu desejo ter a possibilidade de deletar um segurado após buscar por ele
+
+#### Cenários
+Dado que o segurado X já está cadastrado no sistema  
+E o corretor está visualizando os dados do segurado  X
+Quando o corretor clica no botão deletar  
+Então o segurado X não pode mais ser encontrado em pesquisas  
+E o segurado X pode ser econtrado na área de ex-segurados
+
+***
+
+### UC05: Atualizar segurado
+Como um corretor de seguros
+Eu desejo ter a possibilidar de editar os dados cadastrais de um segurado
+
+#### Cenários
+Dado que o segurado X já está cadastrado no sistema
+E o corretor está visualizando os dados do segurado X
+Quando o corretor clica em editar
+Então é possível editar os dados cadastrais do cliente
+
+***
+
+### UC06: Adicionar seguros a um segurado
+Como um corretor de seguros  
+Eu desejo cadastrar um seguro para um segurado toda vez que um novo seguro foi efetivado.
+
+#### Cenários
+Dado que o segurado X já está cadastrado  
+Quando o corretor cria um novo seguro Y  
+E seleciona o segurado X  
+Então o sistema mostra uma menssagem de sucesso  
+E o seguro Y deve estar associado ao segurado X
+
+Quando o corretor cria um novo seguro Y  
+E nãos seleciona um segurado  
+Então um mensagem de erro infomando que um segurado deve ser associado é mostrada
+
+### UC07: Visualizar seguros de um segurado
+Como um corretor de seguros
+Eu desejo visualizar a lista de seguros de um segurado e os dados referentes ao seguro
+
+Como um segurado
+Eu dejeso visualizar a lista de seguros ativos e os dados referentes ao seguro
+
+#### Cenários
+Dado que o segurado X já está cadatrado  
+E com seguros contratados  
+Quando o corretor visualiza a lista de seguros  
+Então uma lista com todos os seguros  
+E ao clicar em um seguro os dados serão visualizados  
+
+Dado que segurado X possui seguros  
+Quando o seguros acessa sua lista de seguros  
+Então uma lista com todos os seus seguros ativos é mostrada  
+E ao clicar em um seguros os dados são visualizados  
+
+***
+
+### UC08: Buscar seguros
+Como um corretor de seguros  
+Eu desejo buscar os seguros de um segurado por status, código, data de efetivação e data de vencimento  
+
+#### Cenários
+Dado que o segurado X já está cadastrado  
+E possui seguros contratados  
+Quando o corretor filtra os seguros ativos  
+Então uma lista com somente os seguros ativos é visializada  
+
+***
+
+### UC09: Remover seguros de um segurado
+Como corretor de seguros  
+Eu desejo deletar o seguro de segurado caso ele tenha sido adicionado por engano
+
+#### Cenários
+Dado que o segurado X posssui um seguro adicionado incorretamente  
+Quando o corretor clica em deletar seguro  
+Então o seguro não pode mais ser visualizado no sistema  
+
 
 
