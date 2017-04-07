@@ -135,3 +135,38 @@ E o corretor está visualizando os dados do seguro
 Quando o corretor clica em editar  
 Então é possivel editar os dados do seguro
 
+***
+
+### UC11: Realizar login
+Como um corretor de seguros  
+Eu desejo que o sistema apresente as funcionalidades de corretor quando eu informar meu login e senha
+
+Como um segurado  
+Eu desejo que o sistema apresente as funcionalidade de segrado quando eu informar meu login e senha
+
+#### Cenários
+Dado que o corretor possui login no sistema
+Quando o corretor informa o login e a senha
+Então ele é redirecionado para a área do corretor
+
+Dado que o segurado possui login no sistema
+Quando o segurado informa o login e senha
+Então o ele é redirecionado para a área do segurado
+
+Dado que o corretor não possui login no sistema
+Quanod ele informa login ou senha invalidos
+Então uma mensagem de erro é informada
+
+Dado que o um usuário possui login no sitema
+Quando ele informa o login ou a senha incorrta
+Então uma mensagem de erro é informada
+
+***
+
+### UC12: Enviar email de contato pelo site
+Como segurado ou possível cliente
+Eu desejo enviar um email de contato para o corretor de seguros através do site/sistema sem estar autenticado
+
+#### Cenários
+Quando eu envio uma mensagem de contato pelo site
+Então o corretor recebe esta mensagen
