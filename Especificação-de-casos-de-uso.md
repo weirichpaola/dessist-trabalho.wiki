@@ -82,10 +82,10 @@ E nãos seleciona um segurado
 Então um mensagem de erro infomando que um segurado deve ser associado é mostrada
 
 ### UC07: Visualizar seguros de um segurado
-Como um corretor de seguros
+Como um corretor de seguros  
 Eu desejo visualizar a lista de seguros de um segurado e os dados referentes ao seguro
 
-Como um segurado
+Como um segurado  
 Eu dejeso visualizar a lista de seguros ativos e os dados referentes ao seguro
 
 #### Cenários
