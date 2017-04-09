@@ -185,23 +185,23 @@ Então o cliente recebe um email informando sobre o vencimento
 ***
 
 ### UC15: Verificar vencimento da CNH
-Como corretor de seguros
-Eu desejo ser informando por meio de alertas no sistema que há cliente com CNH para vencer
-E também desejo ter acesso a uma lista de segurado com CNH para vencer em 10 dias
+Como corretor de seguros  
+Eu desejo ser informando por meio de alertas no sistema que há cliente com CNH para vencer  
+E também desejo ter acesso a uma lista de segurado com CNH para vencer em 10 dias  
 
 #### Cenários
-Dado que há pelo menos um segurado com CNH para vencer em 10 dias
-Quando eu entro no sistema
+Dado que há pelo menos um segurado com CNH para vencer em 10 dias  
+Quando eu entro no sistema  
 Então devo visualizar um alerta avisando que há clientes com CNH para vencer em breve
 
 ***
 
 ### UC16: Verificar vencimento de seguros
-Como corretor de seguros
+Como corretor de seguros  
 Eu desejo ser informando por meio de alertas no sistema que há cliente seguro para vencer em 10
 
 #### Cenários
-Dado que há pelo menos um segurado com seguro vencendo em 10 dias
-Quando eu entro no sistema
+Dado que há pelo menos um segurado com seguro vencendo em 10 dias  
+Quando eu entro no sistema  
 Então devo visualizar um alerta avisando que há clientes com seguros vencendo em breve
 
