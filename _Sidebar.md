@@ -9,5 +9,4 @@
 [Plano de Iteração](Plano-de-Iteração)
 [Diagrama de Casos de Uso](Diagrama-de-Casos-de-Uso)
 [Especificação dos Casos de Uso](Especificação-de-casos-de-uso)
-[Casos de Teste] (Casos-de-Teste)
 [Modelo de Negócio]()
