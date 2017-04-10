@@ -10,4 +10,4 @@
 * [Diagrama de Casos de Uso](Diagrama-de-Casos-de-Uso)
 * [Casos de Teste](Casos-de-Teste)
 * [Especificação dos Casos de Uso](Especificação-de-casos-de-uso)
-* [Modelo de Negócio]()
+* [Modelo de Negócio](Modelo-de-negócio)
