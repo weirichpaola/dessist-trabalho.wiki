@@ -11,6 +11,7 @@ O desenvolvimento será realizado integralmente baseado em OpenUP, que é uma m�
 ## Milestones e objetivos
 | Iteração| Objetivos principais|Milestone |
 |---|---|---|
+|Iniciação |Finalizar documentação inicial; Possuir arquitetura do sistema; Casos de uso e casos de teste|Marco 1: 21/03 - 11/04|
 |Elaboração| Eliminar risco 4: Indisponibilidade de infraestrutura; Componentes aprenderem linguagem utilizada; CRUD clientes; CRUD seguros; Autenticação de clientes e corretores | Marco 2: 12/04 - 23/05|
 |Construção | Acompanhamento de seguros vigentes; acompanhamento de cotações em projeto; Testes| Marco 3: 24/05 - 04/07 |
 
