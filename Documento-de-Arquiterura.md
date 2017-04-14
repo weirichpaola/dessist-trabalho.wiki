@@ -10,8 +10,8 @@ Salientamos a importância de que o projeto siga uma arquitetura de fácil compr
 Para a criação e utilização da arquitetura do sistema, assumimos que a equipe esteja em pleno conhecimento das tecnologias que serão utilizadas no projeto. Foi decidida a utilização da linguagem Java, de comum conhecimento da equipe e também pois ser melhor representada junto ao UML, que será a linguagem padrão de documentação de todo o projeto. Toda a camada transacional seguira o padrão da JTA do J2EE, sendo o armazenamento de dados feito todo utilizando um modelo relacional. O sistema tem a premissa de segurança, ou seja, todos os acessos serão mediante autenticação, existindo diversos níveis de permissões e perfis. 
 
 ## Requisitos Arquiteturais
-[JTA Spec](http://www.oracle.com/technetwork/java/javaee/jta/index.html)
-[MCV Layers](https://java.net/projects/mvc-spec/pages/Home)
+* [JTA Spec](http://www.oracle.com/technetwork/java/javaee/jta/index.html)
+* [MVC Layers](https://java.net/projects/mvc-spec/pages/Home)
 
 ## Decisões, restrições e justificativas
 Seguir o padrão arquitetural de camadas, visando a posterior manutenção e continuidade do código de maneira fácil e padronizada.
