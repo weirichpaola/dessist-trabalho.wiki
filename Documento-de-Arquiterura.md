@@ -35,5 +35,5 @@ O projeto utilizará o conceito de MVC como arquitetura padrão para o sistema. 
 * **Diagrama de Classes X Arquitetural:** Abaixo segue um diagrama de classes demostrando a arquitetura que será utilizada.
 
 
-
+![](https://github.com/weirichpaola/dessist-trabalho/blob/master/wiki/assets/iniciation/02%20-%20arquitetura%20x%20classes.jpg)
 
