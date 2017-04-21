@@ -12,6 +12,10 @@ Para a criação e utilização da arquitetura do sistema, assumimos que a equip
 ## Requisitos Arquiteturais
 Os requisitos que serão utilizados para provar a arquitetura do sistema são os requisitos que envolvem as operações de _CRUD_ nas entidades básicas do sistema (Cliente, Seguro, Seguradora) RF01 até RF09, além disso, também será utilizado para comprovar arquitetura a autenticação de usuários RF11 e RF12. Os requisitos não funcionais que comprovarão a arquitetura serão RF01 até o RF03.  
 
+Alguns das tecnologias e padrões utilizados serão:
+[JTA Spec](http://www.oracle.com/technetwork/java/javaee/jta/index.html)
+[MVC Layers](https://java.net/projects/mvc-spec/pages/Home)
+
 ## Decisões, restrições e justificativas
 Seguir o padrão arquitetural de camadas, visando a posterior manutenção e continuidade do código de maneira fácil e padronizada.
 
