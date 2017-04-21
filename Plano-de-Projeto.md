@@ -13,7 +13,9 @@ O desenvolvimento será realizado integralmente baseado em OpenUP, que é uma m�
 |---|---|---|
 |Iniciação |Finalizar documentação inicial; Possuir arquitetura do sistema; Casos de uso e casos de teste|Marco 1: 21/03 - 11/04|
 |Elaboração| Eliminar risco 4: Indisponibilidade de infraestrutura; Componentes aprenderem linguagem utilizada; CRUD clientes; CRUD seguros; Autenticação de clientes e corretores | Marco 2: 12/04 - 23/05|
-|Construção | Acompanhamento de seguros vigentes; acompanhamento de cotações em projeto; Testes| Marco 3: 24/05 - 04/07 |
+|Elaboração | Acompanhamento de seguros vigentes; Testes| Marco 3: 24/05 - 04/07 |
+|Construção | acompanhamento de cotações em projeto; Testes| Marco 4: 05/07 - 01/10 |
+|Transição | Suporte via telefone; Suporte; Testes| Marco 5: 1/10/17 - 1/10/18 |
 
 ## Implantação
 O software estará disponível em um servidor local.
