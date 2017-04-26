@@ -10,3 +10,4 @@
 - [Casos de Teste](Casos-de-Teste)
 - [Especificação dos Casos de Uso](Especificação-de-casos-de-uso) 
 - [Modelo de Negócio](Modelo-de-negócio)
+- [Documento de Arquiterura](Documento-de-Arquiterura)
