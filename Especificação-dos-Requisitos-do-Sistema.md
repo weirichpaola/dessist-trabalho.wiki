@@ -2,19 +2,19 @@
 
 ## Requisitos Funcionais
 
-_## RF001 - Criar cliente_
+## _RF001 - Criar cliente_
 O corretor deve ter a possibilidade adicionar um novo cliente no sistema.
 
-_## RF002 - Visualizar cliente_
+## _RF002 - Visualizar cliente_
 O corretor deve ter a possibilidade de visualizar os dados de um cliente.
 
-_## RF003 - Buscar cliente_
+## _RF003 - Buscar cliente_
 O corretor deve ter a possibilidade buscar um cliente por CPF, CNH e nome.
 
-_## RF004 - Remover cliente_
+## _RF004 - Remover cliente_
 O corretor deve ter a possibilidade de remover um cliente.
 
-_## RF005 - Atualizar cliente_
+## _RF005 - Atualizar cliente_
 O corretor deve ter a possibilidade de atualizar os dados cadastrais de um cliente.
 
 ### RF006 - Criar seguro
@@ -32,7 +32,7 @@ O corretor deve ter a possibilidade de atualizar os dados de um seguro de um cli
 ### RF010 - Alerta de vencimento
 O sistema deve alertar o corretor e o segurado sobre o vencimento do seguro e da CNH.
 
-_## RF011 - Autenticação do corretor_
+## _RF011 - Autenticação do corretor_
 O corretor deve fazer login no sistema e ser identificado como tal.
 
 ### RF012 - Autenticação do segurado
