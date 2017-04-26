@@ -8,19 +8,19 @@ O corretor deve ter a possibilidade adicionar um novo cliente no sistema.
 ## _RF002 - Visualizar cliente_
 O corretor deve ter a possibilidade de visualizar os dados de um cliente.
 
-## _RF003 - Buscar cliente_
+### RF003 - Buscar cliente
 O corretor deve ter a possibilidade buscar um cliente por CPF, CNH e nome.
 
-## _RF004 - Remover cliente_
+### RF004 - Remover cliente
 O corretor deve ter a possibilidade de remover um cliente.
 
-## _RF005 - Atualizar cliente_
+### RF005 - Atualizar cliente
 O corretor deve ter a possibilidade de atualizar os dados cadastrais de um cliente.
 
-### RF006 - Criar seguro
+## _RF006 - Criar seguro_
 O corretor deve ter a possibilidade adicionar um seguro a um cliente.
 
-### RF007 - Visualizar seguro 
+## _RF007 - Visualizar seguro_
 O corretor deve ter a possibilidade de visualizar os seguros ativos e inativos de um cliente.
 
 ### RF008 - Desativar seguro
@@ -35,7 +35,7 @@ O sistema deve alertar o corretor e o segurado sobre o vencimento do seguro e da
 ## _RF011 - Autenticação do corretor_
 O corretor deve fazer login no sistema e ser identificado como tal.
 
-### RF012 - Autenticação do segurado
+## _RF012 - Autenticação do segurado_
 O segurado deve fazer login no sistema e ser identificado como tal.
 
 ### RF013 - Envio de cotação
