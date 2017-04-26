@@ -6,5 +6,5 @@ Trabalho da disciplina de desenvolvimento de sistemas PUCRS
 - [Elaboração](Elabora%C3%A7%C3%A3o)
 
 ## Ambientes
-[Testes / Estabilização](https://segmanager-pucrs-staging.herokuapp.com/)
-[Produção](https://segmanager-pucrs.herokuapp.com/)
+* [Testes / Estabilização](https://segmanager-pucrs-staging.herokuapp.com/)
+* [Produção](https://segmanager-pucrs.herokuapp.com/)
