@@ -1,7 +1,11 @@
 1. Mudanças no escopo do projeto
+
 2. Não atingir expectativa do cliente
+
 _3. Perdas de componentes e consequente necessidade realocação de pessoas do time_
+
 _4. Indisponibilidade de infraestrutura (servidor, banco de dados... )_
+
 _5. Curva de aprendizado da linguagem pelos componentes levar mais tempo do que esperado_
 
 Resultados até o momento:
