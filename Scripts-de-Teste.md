@@ -28,8 +28,8 @@ ________________________________________________________________________________
 
 | TS03 - Criação Segurado|                                                                                                                                                          |
 |----------------------|--------------------------------------------------------------------------------------------------|
-| Nome do Teste:       | RF001                                                                                                                                                    |
-| Caso de Uso testado: | Criar Segurado                                                                                                                                 |
+| Nome do Teste:       |  Criar Segurado                                                                                                                                                    |
+| Caso de Uso testado: | RF001                                                                                                                                |
 | Descrição:           | Este teste será realizado manualmente a partir da execução do sistema. Criação de um segurado não existente. Cadastro deve ser concluído com sucesso |
 | Pré-Condições:       | Não cadastrado no sistema.  |                                                                                                          | Pós-Condições:       | Possuir conta no sistema e aparecer na lista de segurados de um corretor.  |                                                                                                      |
 | Resultado:           |                     |                                                                                                                                    
