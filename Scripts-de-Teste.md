@@ -39,3 +39,16 @@ ________________________________________________________________________________
 | Digitar Dados   | Corretor deve preencher nome, email, telefone e bônus do segurado |  |   |
 | Cadastrar | Cadastrar segurado e voltar para página principal do sistema| |   |
 __________________________________________________________________________________________________________________________
+| TS04 - Criação Seguro|                                                                                                                                                          |
+|----------------------|--------------------------------------------------------------------------------------------------|
+| Nome do Teste:       | Criar Seguro                                                                                                                                                  |
+| Caso de Uso testado: | RF006                                                                                                                                 |
+| Descrição:           | Este teste será realizado manualmente a partir da execução do sistema. Criação de um seguro pelo corretor associado a um segurado específico.|
+| Pré-Condições:       | Corretor deve estar logado no sistema. Segurado não deve estar associado a este mesmo seguro.  |                                                                                                          | Pós-Condições:       | Seguro aparece na lista de seguros de um corretor e é associado a um usuário(segurado).  |                                                                                                      |
+| Resultado:           |                     |                                                                                                                                    
+
+| Setup de Teste                           | Resultado Esperado   | P | F |
+|------------------------------------------|------------------------------------|---|---|
+| Digitar Dados   | Corretor deve selecionar segurado, adicionar do que rata-se o seguro, valor e apólice  |  |   |
+| Cadastrar | Corretor deve confirmar o cadastro do seguro| |   |
+__________________________________________________________________________________________________________________________
