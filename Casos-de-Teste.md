@@ -229,7 +229,7 @@ Nenhum seguro deverá ser listado
 
 **UC09 Autenticar Segurado e Corretor**
 
-** TC01**
+**TC01**
 Acessar com senha incorreta
 
 Acessar com login incorreto
