@@ -177,8 +177,6 @@ O sistema não deve mostrar nenhum seguro para o segurado
 
 **UC08 - Consultar Seguros**		
 
-
-
 **TC01**
 
 Consultar por status onde existam seguros	
@@ -228,3 +226,19 @@ Listar todos os seguros na data selecionada
 Consultar por data de vencimento inexistente	
 
 Nenhum seguro deverá ser listado
+
+**UC09 Autenticar Segurado e Corretor**
+
+** TC01**
+Acessar com senha incorreta
+
+Acessar com login incorreto
+
+Acessar com login e senha incorretos
+
+O usuário receberá mensagens de erro adequadas e não poderá acessar o sistema
+
+**TC02**
+Acessar com login e senha corretos
+
+O usuário é redirecionado a sua página principal com sucesso.
