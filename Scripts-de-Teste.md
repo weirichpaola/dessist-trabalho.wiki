@@ -10,3 +10,4 @@
 |------------------------------------------|------------------------------------|---|---|
 | Digitar Usuário   | Usuário na caixa de usuário ao pressionar Tab o campo é trocado para campo de senha. | X |   |
 | Digitar Senha e pressionar enter ou clicar no botão "Login" | Página principal do corretor aparece página com segurados.                | X |   |
+__________________________________________________________________________________________________________________________
