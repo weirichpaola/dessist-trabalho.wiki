@@ -1,4 +1,4 @@
-# Glosário
+# Glossário
 
 | Termo    | Definição |
 |----------|-----------|
