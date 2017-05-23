@@ -1,4 +1,4 @@
-| TS01 - Autenticação  |                                                                                                                                                          |
+| TS01-01 - Autenticação  |                                                                                                                                                          |
 |----------------------|--------------------------------------------------------------------------------------------------|
 | Nome do Teste:       |  Autenticação de Corretor                                                                                                                                                    |
 | Caso de Uso testado: |RF011                                                                                                                                 |
@@ -12,7 +12,7 @@
 | Digitar Senha e pressionar enter ou clicar no botão "Login" | Página principal do corretor aparece página com segurados.                | X |   |
 __________________________________________________________________________________________________________________________
 
-| TS02 - Autenticação  |                                                                                                                                                          |
+| TS02-01 - Autenticação  |                                                                                                                                                          |
 |----------------------|--------------------------------------------------------------------------------------------------|
 | Nome do Teste:       | Autenticação de Segurado|
 | Caso de Uso testado: | RF012  |
@@ -26,7 +26,7 @@ ________________________________________________________________________________
 | Digitar Senha e pressionar enter ou clicar no botão "Login" | Página principal do segurado (vazia) aparece página com segurados.                | X |   |
 __________________________________________________________________________________________________________________________
 
-| TS03 - Criação Segurado|                                                                                                                                                          |
+| TS03-01 - Criação Segurado|                                                                                                                                                          |
 |----------------------|--------------------------------------------------------------------------------------------------|
 | Nome do Teste:       |  Criar Segurado                                                                                                                                                    |
 | Caso de Uso testado: | RF001                                                                                                                                |
@@ -39,7 +39,22 @@ ________________________________________________________________________________
 | Digitar Dados   | Corretor deve preencher nome, email, telefone e bônus do segurado | X |   |
 | Cadastrar | Cadastrar segurado e voltar para página principal do sistema| X |   |
 __________________________________________________________________________________________________________________________
-| TS04 - Criação Seguro|                                                                                                                                                          |
+| TS04-1 - Criação Seguro|                                                                                                                                                          |
+|----------------------|--------------------------------------------------------------------------------------------------|
+| Nome do Teste:       | Criar Seguro                                                                                                                                                  |
+| Caso de Uso testado: | RF006                                                                                                                                 |
+| Descrição:           | Este teste será realizado manualmente a partir da execução do sistema. Criação de um seguro pelo corretor associado a um segurado específico.|
+| Pré-Condições:       | Corretor deve estar logado no sistema. Segurado não deve estar associado a este mesmo seguro.  |                                                                                                          | Pós-Condições:       | Seguro aparece na lista de seguros de um corretor e é associado a um usuário(segurado).  |                                                                                                      |
+| Resultado:           | O seguro não está associado ao segurado no banco de dados                   |                                                                                                                                    
+
+| Setup de Teste                           | Resultado Esperado   | P | F |
+|------------------------------------------|------------------------------------|---|---|
+| Digitar Dados   | Corretor deve selecionar segurado, adicionar do que rata-se o seguro, valor e apólice  |  |X   |
+| Cadastrar | Corretor deve confirmar o cadastro do seguro| X |   |
+
+---
+
+| TS04-02 - Criação Seguro|                                                                                                                                                          |
 |----------------------|--------------------------------------------------------------------------------------------------|
 | Nome do Teste:       | Criar Seguro                                                                                                                                                  |
 | Caso de Uso testado: | RF006                                                                                                                                 |
