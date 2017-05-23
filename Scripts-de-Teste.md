@@ -52,9 +52,9 @@ ________________________________________________________________________________
 | Digitar Dados   | Corretor deve selecionar segurado, adicionar do que rata-se o seguro, valor e apólice  |  |X   |
 | Cadastrar | Corretor deve confirmar o cadastro do seguro| X |   |
 
----
+***
 
-| TS04-02 - Criação Seguro|                                                                                                                                                          |
+|TS04-02 - Criação Seguro|                                                                                                                                                          |
 |----------------------|--------------------------------------------------------------------------------------------------|
 | Nome do Teste:       | Criar Seguro                                                                                                                                                  |
 | Caso de Uso testado: | RF006                                                                                                                                 |
