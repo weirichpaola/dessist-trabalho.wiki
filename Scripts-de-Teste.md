@@ -36,8 +36,8 @@ ________________________________________________________________________________
 
 | Setup de Teste                           | Resultado Esperado   | P | F |
 |------------------------------------------|------------------------------------|---|---|
-| Digitar Dados   | Corretor deve preencher nome, email, telefone e bônus do segurado |  |   |
-| Cadastrar | Cadastrar segurado e voltar para página principal do sistema| |   |
+| Digitar Dados   | Corretor deve preencher nome, email, telefone e bônus do segurado | X |   |
+| Cadastrar | Cadastrar segurado e voltar para página principal do sistema| X |   |
 __________________________________________________________________________________________________________________________
 | TS04 - Criação Seguro|                                                                                                                                                          |
 |----------------------|--------------------------------------------------------------------------------------------------|
@@ -49,6 +49,6 @@ ________________________________________________________________________________
 
 | Setup de Teste                           | Resultado Esperado   | P | F |
 |------------------------------------------|------------------------------------|---|---|
-| Digitar Dados   | Corretor deve selecionar segurado, adicionar do que rata-se o seguro, valor e apólice  |  |   |
-| Cadastrar | Corretor deve confirmar o cadastro do seguro| |   |
+| Digitar Dados   | Corretor deve selecionar segurado, adicionar do que rata-se o seguro, valor e apólice  | X |   |
+| Cadastrar | Corretor deve confirmar o cadastro do seguro| X |   |
 __________________________________________________________________________________________________________________________
