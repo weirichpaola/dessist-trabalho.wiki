@@ -32,7 +32,7 @@ ________________________________________________________________________________
 | Caso de Uso testado: | RF001                                                                                                                                |
 | Descrição:           | Este teste será realizado manualmente a partir da execução do sistema. Criação de um segurado não existente. Cadastro deve ser concluído com sucesso |
 | Pré-Condições:       | Não cadastrado no sistema.  |                                                                                                          | Pós-Condições:       | Possuir conta no sistema e aparecer na lista de segurados de um corretor.  |                                                                                                      |
-| Resultado:           |                     |                                                                                                                                    
+| Resultado:           | Passou                    |                                                                                                                                    
 
 | Setup de Teste                           | Resultado Esperado   | P | F |
 |------------------------------------------|------------------------------------|---|---|
@@ -59,7 +59,7 @@ ________________________________________________________________________________
 | Caso de Uso testado: | RF006                                                                                                                                 |
 | Descrição:           | Este teste será realizado manualmente a partir da execução do sistema. Criação de um seguro pelo corretor associado a um segurado específico.|
 | Pré-Condições:       | Corretor deve estar logado no sistema. Segurado não deve estar associado a este mesmo seguro.  |                                                                                                          | Pós-Condições:       | Seguro aparece na lista de seguros de um corretor e é associado a um usuário(segurado).  |                                                                                                      |
-| Resultado:           |                     |                                                                                                                                    
+| Resultado:           | Passou                    |                                                                                                                                    
 
 | Setup de Teste                           | Resultado Esperado   | P | F |
 |------------------------------------------|------------------------------------|---|---|
