@@ -66,3 +66,18 @@ ________________________________________________________________________________
 | Digitar Dados   | Corretor deve selecionar segurado, adicionar do que rata-se o seguro, valor e apólice  | X |   |
 | Cadastrar | Corretor deve confirmar o cadastro do seguro| X |   |
 __________________________________________________________________________________________________________________________
+
+| TS002-01 - Visualizar Segurado|                                                                                                                                                          |
+|----------------------|--------------------------------------------------------------------------------------------------|
+| Nome do Teste:       |  Visualizar Segurado                                                                                                                                                    |
+| Caso de Uso testado: | RF002                                                                                                                                |
+| Descrição:           | Este teste será realizado manualmente a partir da execução do sistema. Ao tele principal de segurados deve mostrar os seguros cadastrado. Corretor ao clicar em editar deve ver todos os dados so segurado |
+| Pré-Condições:       | Existir segurados cadastrados no sistema  |                                                                                                          | Pós-Condições:       | Corretor deve poder visualizar os dados do segurado corretamente  |                                                                                                      |
+| Resultado:           | Passou                    |                                                                                                                                    
+
+| Setup de Teste                           | Resultado Esperado   | P | F |
+|------------------------------------------|------------------------------------|---|---|
+| Visualização em tabela   | Corretor deve visualizar os dados principais sos segurados em uma tabela  | X |   |
+| Tela de edição | Corretor deve ver todos os dados de um segurado, com os dados corretos | X |   |
+_________
+_______________
