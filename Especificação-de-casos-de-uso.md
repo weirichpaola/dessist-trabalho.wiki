@@ -148,19 +148,19 @@ Eu desejo que o sistema apresente as funcionalidade de segurado quando eu inform
 
 #### Cenários
 Dado que o corretor possui login no sistema  
-Quando o corretor informa o login e a senha  
+Quando o corretor informa o login e a senha e clicar "Entrar"
 Então ele é redirecionado para a área do corretor  
 
 Dado que o segurado possui login no sistema  
-Quando o segurado informa o login e senha  
+Quando o segurado informa o login e senha  e clicar "Entrar"
 Então o ele é redirecionado para a área do segurado  
 
 Dado que o corretor não possui login no sistema  
-Quanod ele informa login ou senha invalidos  
+Quando ele informa login ou senha invalidos e clicar "Entrar"
 Então uma mensagem de erro é informada  
 
 Dado que o um usuário possui login no sistema  
-Quando ele informa o login ou a senha incorreta  
+Quando ele informa o login ou a senha incorreta e clicar "Entrar"
 Então uma mensagem de erro é informada  
 
 ***
