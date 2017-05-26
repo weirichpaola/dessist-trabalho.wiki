@@ -80,4 +80,3 @@ ________________________________________________________________________________
 | Visualização em tabela   | Corretor deve visualizar os dados principais sos segurados em uma tabela  | X |   |
 | Tela de edição | Corretor deve ver todos os dados de um segurado, com os dados corretos | X |   |
 _________
-_______________
