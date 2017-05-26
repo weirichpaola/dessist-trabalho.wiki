@@ -37,9 +37,15 @@ O projeto utilizará o conceito de MVC como arquitetura padrão para o sistema. 
 * **Logical:** O container principal do Sistema será o JSF, o qual ficará encarregado de toda a questão transacional entre as camadas, bem como a injeção automatizada de recursos. Os pacotes do Sistema deverão seguir, cada um em sua sub árvore, a partir de “br.pucrs.segmanager”, sempre respeitando a estruturação de acordo com as camadas e responsabilidade de cada objeto.
 * **Diagrama de Classes X Arquitetural:** Abaixo segue um diagrama de classes demostrando a arquitetura que será utilizada.
 
-## Requisitos de Hardware
-Para a execução dos sistema é necessário uma máquina com sistema operacional MacOS, Linux, ou Windows com pelo menos 1GB de RAM dedicada ao processo e com Java Runtime Environment instalada.
-
 
 ![](https://github.com/weirichpaola/dessist-trabalho/blob/master/wiki/assets/iniciation/02%20-%20arquitetura%20x%20classes.jpg)
 
+## Requisitos de Hardware
+Para a execução dos sistema é necessário uma máquina com sistema operacional MacOS, Linux, ou Windows com pelo menos 1GB de RAM dedicada ao processo e com Java Runtime Environment instalada.
+
+## Banco de Dados
+- Modelagem lógica
+![](https://github.com/weirichpaola/dessist-trabalho/blob/master/wiki/assets/iniciation/logico.png)
+
+- Modelagem Física
+![](https://github.com/weirichpaola/dessist-trabalho/blob/master/wiki/assets/iniciation/fisico.png)
