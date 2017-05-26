@@ -46,7 +46,7 @@ Dado que o corretor não possui login no sistema
 Quando ele informa login ou senha inválidos e clicar "Entrar"
 Então uma mensagem de erro é informada  
 
-**UC011.2 (RF012) - Autenticação do segurado **
+**UC011.2 (RF012) - Autenticação do segurado**
 
 **TC01**
 Dado que o segurado possui login no sistema  
