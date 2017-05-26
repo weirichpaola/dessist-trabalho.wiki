@@ -6,11 +6,13 @@ Eu desejo ter a possiblidade de adicionar um novo usuário não existete no sist
 
 #### Cenários
 Dado que o segurado X não está registrado no sistema    
-Quando o corretor de seguros adiciona o segurado X    
+Quando o corretor de seguros clica em "Criar segurado"
+E preenche os dados do segurado corretamente
 Então o corretor receber uma mensagem de sucesso    
 
 Dado que o segurado X já está cadastrado no sistema    
-Quando o corretor tenta adicionar o segurado X  
+Quando o corretor de seguros clica em "Criar segurado"  
+E preenche os dados do segurado repetindo o CPF de algum já cadastrado
 Então o corretor deve ver a mensagem de erro "Segurado já cadastrado".  
 
 ***
@@ -21,7 +23,7 @@ Eu desejo ter a possibilidade de visualizar os dados de um segurado cadastrado
 
 #### Cenários
 Dado que o segurado X já está registrado  
-Quando o corretor seleciona o segurado X  
+Quando o corretor seleciona o segurado X e clica em "Visualizar" 
 Então os dados do segurado X devem ser mostrados ao corretor  
 
 ***
@@ -60,8 +62,8 @@ Eu desejo ter a possibilidade de editar os dados cadastrais de um segurado
 
 #### Cenários
 Dado que o segurado X já está cadastrado no sistema
-E o corretor está visualizando os dados do segurado X
-Quando o corretor clica em editar
+E o corretor está na lista de segurados
+Quando o corretor clica em "Editar"
 Então é possível editar os dados cadastrais do cliente
 
 ***
