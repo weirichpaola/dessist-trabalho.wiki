@@ -47,5 +47,5 @@ Para a execução dos sistema é necessário uma máquina com sistema operaciona
 - Modelagem lógica
 ![](https://github.com/weirichpaola/dessist-trabalho/blob/master/wiki/assets/iniciation/logico.png)
 
-- Modelagem Física
+- Classes de análise
 ![](https://github.com/weirichpaola/dessist-trabalho/blob/master/wiki/assets/iniciation/fisico.png)
