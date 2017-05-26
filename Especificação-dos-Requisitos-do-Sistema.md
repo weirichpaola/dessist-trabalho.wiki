@@ -78,3 +78,12 @@ O sistema deve ser desenvolvido em Java e utilizando um banco de dados relaciona
 O sistema deve ser possuir testes unitários cobrindo, no mínimo, os requisitos mais importantes.
 
 ## Regras de Negócio
+Não foram identificadas regras específicas do negócio
+
+## Restrições do sistema
+ - O sistema pode ser acessado somente por clientes que adquirirem o produto
+ - O sistema pode ser acessado somente através de navegadores de Internet
+
+## Interface com outros sistema
+Não foram identificadas interfaces com outros sistemas
+
