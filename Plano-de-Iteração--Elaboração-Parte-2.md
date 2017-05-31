@@ -3,7 +3,7 @@
 ## Objetivos
 Durante as duas iterações do segundo processo de _Elaboração_ (Marco 3) espera-se:
 * Sistema com backup e restauração do banco de dados
-* Cliente estará visualizando seus seguros
+* Segurado poderá visualizar seus seguros
 * Envio de email sobre aviso de vencimentos
 
 ## _Issues_
