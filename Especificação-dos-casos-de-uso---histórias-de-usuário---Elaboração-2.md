@@ -83,20 +83,13 @@ Quando o corretor cria um novo seguro Y
 E nãos seleciona um segurado  
 Então um mensagem de erro infamando que um segurado deve ser associado é mostrada
 
-### UC07: Visualizar seguros de um segurado - RF007
-Como um corretor de seguros  
-Eu desejo visualizar a lista de seguros de um segurado e os dados referentes ao seguro
+***
 
+### UC07: Visualizar seguros de um segurado - RF007
 Como um segurado  
 Eu dejeso visualizar a lista de seguros ativos e os dados referentes ao seguro
 
 #### Cenários
-Dado que o segurado X já está cadastrado  
-E com seguros contratados  
-Quando o corretor visualiza a lista de seguros  
-Então uma lista com todos os seguros  
-E ao clicar em um seguro os dados serão visualizados  
-
 Dado que segurado X possui seguros  
 Quando o seguros acessa sua lista de seguros  
 Então uma lista com todos os seus seguros ativos é mostrada  
@@ -667,3 +660,15 @@ Quando o corretor clica na aba "Segurança"
 E clica no botão "Restaurar backup"  
 Então o  backup dos dados é resturado
 E o sistema apresenta os dados do último backup
+
+*** 
+###UC19: Visualizar seguros de um segurado - RF007
+Como um corretor de seguros  
+Eu desejo visualizar a lista de seguros de um segurado e os dados referentes ao seguro
+
+#### Cenários
+Dado que o segurado X já está cadastrado  
+E com seguros contratados  
+Quando o corretor visualiza a lista de seguros  
+Então uma lista com todos os seguros  
+E ao clicar em um seguro os dados serão visualizados
