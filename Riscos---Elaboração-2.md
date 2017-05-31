@@ -1,6 +1,8 @@
 1. Mudanças no escopo do projeto
+Abordagem: aplicar a mudança e realizar replanejamento.
 
 2. Não atingir expectativa do cliente
+Abordagem: Interagir com o cliente para minimizar ao máximo o risco e definir as expectativas.
 
 ## Riscos Resolvidos:
 
