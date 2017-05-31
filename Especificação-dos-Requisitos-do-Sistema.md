@@ -56,10 +56,6 @@ O sistema deve enviar um email para o cliente avisando do vencimento do seguro e
 ### RF018 - Chat para contato
 O cliente pode contatar a empresa através do chat disponível na página.
 
-### RF019 - Backup e Restauração do banco de dados
-O corretor de seguros deve poder realizar backup dos dados presentes no banco de dados e restaurar esses dados
-futuramente
-
 ## Requisitos não funcionais
 
 ### RNF001 - Sistema web
