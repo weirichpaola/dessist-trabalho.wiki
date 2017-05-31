@@ -211,6 +211,8 @@ Quando o corretor clica na aba "Segurança"
 E clica no botão "Realizar backup"  
 Então um backup do banco de dados é criado e persistido  
 
+***
+
 ### UC18: Restaurar backup do banco de dados - [RF018](Especifica%C3%A7%C3%A3o-dos-Requisitos-do-Sistema---Elabora%C3%A7%C3%A3o-2#rf019---backup-e-restaura%C3%A7%C3%A3o-do-banco-de-dados)
 Como corretor de seguros  
 Eu desejo ter a possibilidade de restaurar o backup dos dados do sistema caso necessário  
