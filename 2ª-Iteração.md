@@ -5,4 +5,4 @@
 * [Especificação de casos de uso](Especificação-dos-casos-de-uso---histórias-de-usuário---Elaboração-2)
 * [Diagrama de Casos de Uso](Diagrama-de-Casos-de-Uso)
 * [Glossário](Glossário)
-* [Riscos](Riscos)
+* [Riscos](Riscos---Elaboração-2)
