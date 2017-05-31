@@ -2,10 +2,10 @@
 
 ## Requisitos Funcionais
 
-### RF001 - Criar cliente
+### RF001 - Criar cliente (Entregue)
 O corretor deve ter a possibilidade adicionar um novo cliente no sistema.
 
-### RF002 - Visualizar cliente
+### RF002 - Visualizar cliente (Entregue)
 O corretor deve ter a possibilidade de visualizar os dados de um cliente.
 
 ### RF003 - Buscar cliente
@@ -17,10 +17,10 @@ O corretor deve ter a possibilidade de remover um cliente.
 ### RF005 - Atualizar cliente
 O corretor deve ter a possibilidade de atualizar os dados cadastrais de um cliente.
 
-### RF006 - Criar seguro
+### RF006 - Criar seguro (Entregue)
 O corretor deve ter a possibilidade adicionar um seguro a um cliente.
 
-### RF007 - Visualizar seguro 
+### RF007 - Visualizar seguro
 O corretor deve ter a possibilidade de visualizar os seguros ativos e inativos de um cliente.
 
 ### RF008 - Desativar seguro
@@ -32,10 +32,10 @@ O corretor deve ter a possibilidade de atualizar os dados de um seguro de um cli
 ### RF010 - Alerta de vencimento
 O sistema deve alertar o corretor e o segurado sobre o vencimento do seguro e da CNH.
 
-### RF011 - Autenticação do corretor
+### RF011 - Autenticação do corretor (Entregue)
 O corretor deve fazer login no sistema e ser identificado como tal.
 
-### RF012 - Autenticação do segurado
+### RF012 - Autenticação do segurado (Entregue)
 O segurado deve fazer login no sistema e ser identificado como tal.
 
 ### RF013 - Envio de cotação
@@ -56,6 +56,9 @@ O sistema deve enviar um email para o cliente avisando do vencimento do seguro e
 ### RF018 - Chat para contato
 O cliente pode contatar a empresa através do chat disponível na página.
 
+### RF019 - Backup e Restauração do banco de dados
+O corretor de seguros deve poder realizar backup dos dados presentes no banco de dados e restaurar esses dados
+futuramente
 
 ## Requisitos não funcionais
 
