@@ -6,3 +6,4 @@
 * [Diagrama de Casos de Uso](Diagrama-de-Casos-de-Uso)
 * [Glossário](Glossário)
 * [Riscos](Riscos---Elaboração-2)
+* [Casos de Teste](Casos-de-Teste---Elaboração-2)
