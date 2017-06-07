@@ -52,13 +52,13 @@ Então nenhum email é enviado pelo sistema
 
 ## UC007 - Visualizar seguros de um segurado
 
-##TC007-01
+#### TC007-01
 Dado que segurado X possui seguros  
 Quando o segurado X está na página de Seguros  
 Então uma lista com todos os seus seguros ativos é mostrada  
 E ao clicar em um seguros os dados são visualizados  
 
-##TC007-02
+#### TC007-02
 Dado que segurado X possui não seguros ativos  
 Quando o segurado X está na página de Seguros  
 Então uma lista vazia é mostrada  
