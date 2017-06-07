@@ -218,12 +218,12 @@ Como corretor de seguros
 Eu desejo ter a possibilidade de restaurar o backup dos dados do sistema caso necessário  
 
 #### Cenários
-Dado que o corretor de seguros está autenticado no sistema
-Quando o corretor clica na aba "Segurança"
-E clica no botão "Restaurar backup"
-E realiza upload do arquivo de backup  
-Então o  backup dos dados é restaurado
-E o sistema apresenta os dados do último backup
+Dado que o corretor de seguros está autenticado no sistema  
+Quando o corretor clica na aba "Segurança"  
+E clica no botão "Restaurar backup"  
+E realiza upload do arquivo de backup    
+Então o  backup dos dados é restaurado  
+E o sistema apresenta os dados do último backup  
 
 *** 
 ### UC19: Visualizar seguros de um segurado - [RF007](Especifica%C3%A7%C3%A3o-dos-Requisitos-do-Sistema---Elabora%C3%A7%C3%A3o-2#rf006---criar-seguro-entregue)
