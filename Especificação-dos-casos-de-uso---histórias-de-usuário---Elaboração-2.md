@@ -209,7 +209,7 @@ Eu desejo ter a possibilidade de realizar backup dos dados do sistema
 Dado que o corretor de seguros está autenticado no sistema  
 Quando o corretor clica na aba "Segurança"  
 E clica no botão "Realizar backup"  
-Então um backup do banco de dados é criado e persistido  
+Então um backup do banco de dados é criado, persistido e enviado por email ao corretor
 
 ***
 
@@ -220,8 +220,9 @@ Eu desejo ter a possibilidade de restaurar o backup dos dados do sistema caso ne
 #### Cenários
 Dado que o corretor de seguros está autenticado no sistema
 Quando o corretor clica na aba "Segurança"
-E clica no botão "Restaurar backup"  
-Então o  backup dos dados é resturado
+E clica no botão "Restaurar backup"
+E realiza upload do arquivo de backup  
+Então o  backup dos dados é restaurado
 E o sistema apresenta os dados do último backup
 
 *** 
