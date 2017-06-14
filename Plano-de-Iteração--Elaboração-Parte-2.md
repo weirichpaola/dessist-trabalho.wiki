@@ -5,6 +5,7 @@ Durante as duas iterações do segundo processo de _Elaboração_ (Marco 3) espe
 * Sistema com backup e restauração do banco de dados
 * Segurado poderá visualizar seus seguros
 * Envio de email sobre aviso de vencimentos
+[Quadro de tarefas](https://github.com/weirichpaola/dessist-trabalho/projects/4)
 
 ## _Issues_
 * Redefinição da arquitetura do sistema
