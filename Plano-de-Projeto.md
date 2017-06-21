@@ -13,7 +13,9 @@ O desenvolvimento será realizado integralmente baseado em OpenUP, que é uma m�
 |---|---|---|
 |Iniciação |Finalizar documentação inicial; Possuir arquitetura do sistema; Casos de uso e casos de teste|Marco 1: 21/03 - 11/04|
 |Elaboração| Mitigar risco 4: Indisponibilidade de infraestrutura; Componentes aprenderem linguagem utilizada; CRUD clientes; RF011: Autenticação do corretor; RF012: Autenticação do segurado; RF001: Criar segurado; RF002: Visualizar segurado; RF006: Criar seguro; RF005: Atualizar cliente | Marco 2: 12/04 - 23/05|
-|Elaboração | RF017: Backup do banco de dados; RF018: Restauração do banco de dados; RF010: Envio automatico de email; RF015: Segurado Visualiza seus Seguros; RF009: Atualizar Seguro| Marco 3: 24/05 - 14/07 |
+|Elaboração | RF017: Backup do banco de dados;
+
+ RF018: Restauração do banco de dados; RF010: Envio automatico de email; RF015: Segurado Visualiza seus Seguros; RF009: Atualizar Seguro| Marco 3: 24/05 - 14/07 |
 |Construção | RF003: Buscar cliente; RF004: Remover cliente; RF008: Desativar seguro; RF013: Envio de cotação; RF014: Analise de cotação; RF016: Email de contato; RF018: Chat para contato  | Marco 4: 15/07 - 11/10 |
 |Transição | Suporte via telefone; Suporte; Testes| Marco 5: 12/10/17 - 12/10/18 |
 
