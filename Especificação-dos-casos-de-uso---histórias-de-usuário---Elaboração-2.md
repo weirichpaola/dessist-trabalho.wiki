@@ -83,8 +83,6 @@ Quando o corretor cria um novo seguro Y
 E nãos seleciona um segurado  
 Então um mensagem de erro infamando que um segurado deve ser associado é mostrada
 
-***
-
 *** 
 ### UC07: Visualizar seguros de um segurado - [RF007](Especifica%C3%A7%C3%A3o-dos-Requisitos-do-Sistema---Elabora%C3%A7%C3%A3o-2#rf006---criar-seguro-entregue)
 Como um corretor de seguros  
@@ -96,18 +94,6 @@ E com seguros contratados
 Quando o corretor visualiza a lista de seguros  
 Então uma lista com todos os seguros  
 E ao clicar em um seguro os dados serão visualizados
-
-***
-
-### UC07-1: Visualizar seguros de um segurado - [RF007](Especifica%C3%A7%C3%A3o-dos-Requisitos-do-Sistema---Elabora%C3%A7%C3%A3o-2#rf006---criar-seguro-entregue)
-Como um segurado  
-Eu dejeso visualizar a lista de seguros ativos e os dados referentes ao seguro
-
-#### Cenários
-Dado que segurado X possui seguros  
-Quando o seguros acessa sua lista de seguros  
-Então uma lista com todos os seus seguros ativos é mostrada  
-E ao clicar em um seguros os dados são visualizados  
 
 ***
 
