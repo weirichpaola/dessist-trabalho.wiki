@@ -85,6 +85,20 @@ Então um mensagem de erro infamando que um segurado deve ser associado é mostr
 
 ***
 
+*** 
+### UC07: Visualizar seguros de um segurado - [RF007](Especifica%C3%A7%C3%A3o-dos-Requisitos-do-Sistema---Elabora%C3%A7%C3%A3o-2#rf006---criar-seguro-entregue)
+Como um corretor de seguros  
+Eu desejo visualizar a lista de seguros de um segurado e os dados referentes ao seguro
+
+#### Cenários
+Dado que o segurado X já está cadastrado  
+E com seguros contratados  
+Quando o corretor visualiza a lista de seguros  
+Então uma lista com todos os seguros  
+E ao clicar em um seguro os dados serão visualizados
+
+***
+
 ### UC07-1: Visualizar seguros de um segurado - [RF007](Especifica%C3%A7%C3%A3o-dos-Requisitos-do-Sistema---Elabora%C3%A7%C3%A3o-2#rf006---criar-seguro-entregue)
 Como um segurado  
 Eu dejeso visualizar a lista de seguros ativos e os dados referentes ao seguro
@@ -187,6 +201,32 @@ Quando eu envio uma pedido de cotação pelo site
 Então o corretor recebe esta mensagem 
 
 *** 
+### UC14-1: Analise de cotação - [RF014])
+Como um corretor de seguros  
+Eu desejo visualizar as cotações enviadas pelos meus segurados
+
+#### Cenários
+Dado que recebi uma coação no sistema
+Quando eu visualizar os dados
+Então o segurado saberá que a cotação já está em análise
+
+Dado que recebi uma coação no sistema
+Quando eu informar as propostas de seguro
+Então o segurado poderá optar entre uma delas no sistema
+
+***
+
+### UC15-1: Visualizar meus seguros - [RF015]
+Como um segurado  
+Eu desejo visualizar todos o seguros contratados com a corretora
+
+#### Cenários
+Dado que o segurado X já está cadastrado  
+E com seguros contratados  
+Quando o segurado visualiza a lista de seguros  
+Então uma lista com todos os seus seguros  
+
+*** 
 
 ### UC16-1: Enviar email de contato pelo site - [RF016](Especifica%C3%A7%C3%A3o-dos-Requisitos-do-Sistema---Elabora%C3%A7%C3%A3o-2#rf013---envio-de-cota%C3%A7%C3%A3o)
 Como segurado ou possível cliente  
@@ -273,39 +313,3 @@ E realiza upload do arquivo de backup
 Então o  backup dos dados é restaurado  
 E o sistema apresenta os dados do último backup  
 
-*** 
-### UC07: Visualizar seguros de um segurado - [RF007](Especifica%C3%A7%C3%A3o-dos-Requisitos-do-Sistema---Elabora%C3%A7%C3%A3o-2#rf006---criar-seguro-entregue)
-Como um corretor de seguros  
-Eu desejo visualizar a lista de seguros de um segurado e os dados referentes ao seguro
-
-#### Cenários
-Dado que o segurado X já está cadastrado  
-E com seguros contratados  
-Quando o corretor visualiza a lista de seguros  
-Então uma lista com todos os seguros  
-E ao clicar em um seguro os dados serão visualizados
-
-*** 
-### UC14-1: Analise de cotação - [RF014])
-TODOOOOOOOOOOOOOOOOOOOO
-Como um corretor de seguros  
-Eu desejo visualizar a lista de seguros de um segurado e os dados referentes ao seguro
-
-#### Cenários
-Dado que o segurado X já está cadastrado  
-E com seguros contratados  
-Quando o corretor visualiza a lista de seguros  
-Então uma lista com todos os seguros  
-E ao clicar em um seguro os dados serão visualizados
-
-***
-
-### UC15-1: Visualizar meus seguros - [RF015]
-Como um segurado  
-Eu desejo visualizar todos o seguros contratados com a corretora
-
-#### Cenários
-Dado que o segurado X já está cadastrado  
-E com seguros contratados  
-Quando o segurado visualiza a lista de seguros  
-Então uma lista com todos os seus seguros  
