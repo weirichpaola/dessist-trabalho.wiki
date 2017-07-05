@@ -96,15 +96,29 @@ _________
 | Cadastrar | Corretor deve confirmar o cadastro do seguro| X |   |
 __________________________________________________________________________________________________________________________
 
-| TS002-01 - Visualizar Segurado|                                                                                                                                                          |
+| TS017-01 - Backup do Banco de Dados|                                                                                                                                                          |
 |----------------------|--------------------------------------------------------------------------------------------------|
-| Nome do Teste:       |  Visualizar Segurado                                                                                                                                                    |
-| Caso de Uso testado: | RF002                                                                                                                                |
-| Descrição:           | Este teste será realizado manualmente a partir da execução do sistema. Ao tele principal de segurados deve mostrar os seguros cadastrado. Corretor ao clicar em editar deve ver todos os dados so segurado |
-| Pré-Condições:       | Existir segurados cadastrados no sistema  |                                                                                                          | Pós-Condições:       | Corretor deve poder visualizar os dados do segurado corretamente  |                                                                                                      |
+| Nome do Teste:       |  Realizar backup do banco de dados                                                                                                                                                   |
+| Caso de Uso testado: | RF017                                                                                                                                |
+| Descrição:           | Este teste será realizado manualmente a partir da execução do sistema. A tela principal de segurados deve mostrar a aba de configurações. Corretor ao clicar nesta é redirecionado a uma página com botão para efetuar backup do banco de dados|
+| Pré-Condições:       | Existir pelo menos um corretor cadastrado|                                                                                                          | Pós-Condições:       | Corretor deve poder visualizar a mensagem de sucesso de backup realizado |                                                                                                      |
 | Resultado:           | Passou                    |                                                                                                                                    
 
 | Setup de Teste                           | Resultado Esperado   | P | F |
 |------------------------------------------|------------------------------------|---|---|
-| Visualização em tabela   | Corretor deve visualizar os dados principais sos segurados em uma tabela  | X |   |
-| Tela de edição | Corretor deve ver todos os dados de um segurado, com os dados corretos | X |   |
+| Abrir aba de configurações   |Corretor deve visualizar botão de backup e restore| X |   |
+| Pressionar "backup" | Corretor deve receber mensagem de atenção para verificar que ele tem certeza da ação e no caso positivo receber mensagem de sucesso e um arquivo com o backup é enviado por email e também é criado na aplicação.| X |   |
+______________________________________________________________________________________________________
+| TS018-01 - Restauração do Banco de Dados|                                                                                                                                                          |
+|----------------------|--------------------------------------------------------------------------------------------------|
+| Nome do Teste:       |  Restaurar backup do banco de dados                                                                                                                                                   |
+| Caso de Uso testado: | RF018                                                                                                                                |
+| Descrição:           | Este teste será realizado manualmente a partir da execução do sistema. A tela principal de segurados deve mostrar a aba de configurações. Corretor ao clicar nesta é redirecionado a uma página com botão para efetuar restauração do banco de dados|
+| Pré-Condições:       | Existir pelo menos um corretor cadastrado e um backup já deve ter sido executado|                                                                                                          | Pós-Condições:       | Corretor deve poder visualizar a mensagem de sucesso de restauração realizada e banco de dados é restaurado a partir do último backup |                                                                                                      |
+| Resultado:           | Passou                    |                                                                                                                                    
+
+| Setup de Teste                           | Resultado Esperado   | P | F |
+|------------------------------------------|------------------------------------|---|---|
+| Abrir aba de configurações   |Corretor deve visualizar botão de backup e restore| X |   |
+| Pressionar "restore" | Corretor deve receber mensagem de atenção para verificar que ele tem certeza da ação que apagará os dados atuais e os substituirá pelo do último backup e no caso positivo receber mensagem de sucesso, alterando o banco de dados.| X |   |
+__________________________________________________________
