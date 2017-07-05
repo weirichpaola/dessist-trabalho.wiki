@@ -55,10 +55,6 @@ Então é possível editar os dados cadastrais do cliente
 
 ***
 
-
-
-***
-
 ## UC06 (RF006) - Criar Seguro
 
 #### TC006-01
@@ -80,15 +76,32 @@ Então a mensagem "Erro ao criar novo seguro" é exibida
 ## UC007 - Visualizar seguros de um segurado
 
 #### TC007-01
-Dado que segurado X possui seguros  
-Quando o segurado X está na página de Seguros  
+Dado que segurado "Pedro" possui seguros    
+Quando o segurado "Pedro" está na página de Seguros    
 Então uma lista com todos os seus seguros ativos é mostrada  
-E ao clicar em um seguros os dados são visualizados  
 
 #### TC007-02
-Dado que segurado X possui não seguros ativos  
-Quando o segurado X está na página de Seguros  
-Então uma lista vazia é mostrada  
+Dado que segurado "Pedro" possui não seguros ativos  
+Quando o segurado "Pedro" está na página de Seguros  
+Então uma lista vazia com a mensagem "Nenhum seguro disponível" é exibida.  
+
+***
+
+## UC08-1 (RF008) - Remover seguros de um segurado
+
+Dado que o segurado "Pedro" possui um seguro adicionado incorretamente  
+Quando o corretor clica em deletar seguro  
+Então o seguro de "Pedro" não aparece na lista de seguros  
+
+***
+
+## UC09-1 (RF009) - Atualizar seguro
+
+#### TC009-01
+Dado que o segurado "Pedro" possui um seguro
+E o corretor está visualizando os seguros do "Pedro"
+Quando o corretor clica em "editar"
+Então é possivel editar os dados do seguro
 
 ***
 
@@ -140,6 +153,100 @@ Então o ele é redirecionado para a área do segurado
 Dado que o um usuário possui login no sistema  
 Quando ele informa o login ou a senha incorreta e clicar "Entrar"
 Então uma mensagem de erro é informada  
+
+***
+
+## UC13-1 (RF013) - Pedido de Cotação
+
+## TC013-01
+Dado que o futuro segurado "Balaji" está escrevendo uma cotação  
+Quando "Balaji" clica em "Enviar"  
+Então o corretor pode visualizar a cotação enviada na aba "cotações"  
+
+***
+
+## UC14-1 (RF014-1) - Analise de cotação
+
+Dado que o futuro segurado "Balaji" enviou uma cotação  
+Quando o corretor acessar a aba "Cotações"  
+E visualiza a cotação enviada por "Balaji"  
+Então o estado da cotação será alterado para "em análise"  
+E o futuro segurado "Balaji" poderá visualizar o estado da cotação  
+
+Dado que o futuro segurado "Balaji" enviou uma cotação  
+Quando o corretor acessar a aba "Cotações"     
+E informar as propostas de seguro  
+Então "Balaji" poderá escolher qual das cotações ele prefere  
+
+***
+
+## UC15-1 (RF015) - Visualizar meus seguros
+
+#### TC015-01
+Dado que o segurado "Pedro" já está cadastrado  
+E "Pedro" possui seguros contratados  
+Quando "Pedro" realiza o login  
+Então "Pedro" pode visualizar seus seguros contratados na aba "Meus seguros"  
+
+***
+
+## UC16-1 (RF016) - Enviar email de contato pelo site
+
+####TC016-1
+Dado que um futuro segurado "Pedro" envia uma mensagem de contato pelo site  
+Quando "Pedro" clica no botão "Enviar"  
+Então o corretor recebe esta mensagem em seu email  
+
+***
+
+## UC17-1 (RF017) - Enviar email sobre aviso de vencimentos
+
+#### TC017.1-01
+Dado que o segurado "Pedro" possui um seguro prestes a vencer    
+Quando faltam 10 dias para vencer um seguro de "Pedro"  
+Então o corretor recebe um email informando sobre o vencimento  
+
+***
+
+## UC17-2 (RF017) - Verificar vencimento da CNH
+
+#### TC017.2-01
+Dado que há pelo menos um segurado com CNH para vencer em 10 dias  
+Quando o corretor entra no sistema  
+Então devo visualizar um alerta "Existem x segurados com CNH vencendo nos próximos 10 dias" é exibida  
+
+#### TC017.2-02
+Dado que não há nenhum segurado com CNH para vencer em 10 dias  
+Quando o corretor entra no sistema  
+Então nenhum banner de alrta deve ser exibido  
+
+***
+
+## UC17-3 (RF017) - Verificar vencimento da CNH
+
+#### TC017.3-01
+Dado que há pelo menos um segurado com seguro com vencimento em 10 dias  
+Quando o corretor entra no sistema  
+Então devo visualizar um alerta "Existem x segurados com seguro vencendo nos próximos 10 dias" é exibida  
+
+#### TC017.3-02
+Dado que há pelo menos um segurado com seguro com vencimento em 10 dias  
+Quando o corretor entra no sistema  
+Então nenhum banner de alrta deve ser exibido  
+
+***
+
+## UC18-1 (RF018) - Chat para contato
+
+Dado que sou "Pedro" um futuro segurado não cadastrado  
+Quando eu acesso a página inicial  
+Então "Pedro" pode acessar o chat no quanto inferior direito da página  
+E quando clico no chat, uma tela de diálogo é exibida e posso me comunicar com a corretora.  
+
+Dado que sou um segurado cadastrado  
+Quando eu acesso a página inicial  
+Então devo ver no canto inferior direito um chat para conato  
+E quando clico nele, posso me comunicar rapidamente com a corretora  
 
 ***
 
