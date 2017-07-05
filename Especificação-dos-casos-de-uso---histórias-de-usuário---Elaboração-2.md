@@ -133,7 +133,7 @@ Então é possivel editar os dados do seguro
 ***
 
 ### UC10-1 Alerta de vecimento - [RF010]
-Como corretor de seguros
+Como segurado  
 Eu desejo que o sistema me avise quando um seguro ou CNH estiver vencendo
 
 #### Cenários
