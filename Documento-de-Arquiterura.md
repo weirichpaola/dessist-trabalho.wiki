@@ -54,7 +54,7 @@ Para a execução dos sistema é necessário uma máquina com sistema operaciona
 O sistema irá conter a possibilidade da realização de backup dos dados disponíveis na base, sob controle do usuário. O corretor de seguros poderá solicitar a criação do backup dos dados que será enviado para o seu email. Uma vez que o corretor queira restaurar a base de dados, bastará ele realizar o upload do arquivo na área disponível.
 
 ## Diagrama de Implantação
-![](https://github.com/weirichpaola/dessist-trabalho/blob/master/wiki/assets/iniciation/implantacao.png)
+![](https://github.com/weirichpaola/dessist-trabalho/blob/master/wiki/assets/iniciation/implantacao2.png)
 
 ## Diagrama de Componentes
 ![](https://github.com/weirichpaola/dessist-trabalho/blob/master/wiki/assets/iniciation/Componente.png)
