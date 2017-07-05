@@ -96,10 +96,10 @@ _________
 | Cadastrar | Corretor deve confirmar o cadastro do seguro| X |   |
 __________________________________________________________________________________________________________________________
 
-| TS017-01 - Backup do Banco de Dados|                                                                                                                                                          |
+| TS019-01 - Backup do Banco de Dados|                                                                                                                                                          |
 |----------------------|--------------------------------------------------------------------------------------------------|
 | Nome do Teste:       |  Realizar backup do banco de dados                                                                                                                                                   |
-| Caso de Uso testado: | RF017                                                                                                                                |
+| Caso de Uso testado: | RF019 - 1                                                                                                                                |
 | Descrição:           | Este teste será realizado manualmente a partir da execução do sistema. A tela principal de segurados deve mostrar a aba de configurações. Corretor ao clicar nesta é redirecionado a uma página com botão para efetuar backup do banco de dados|
 | Pré-Condições:       | Existir pelo menos um corretor cadastrado|                                                                                                          | Pós-Condições:       | Corretor deve poder visualizar a mensagem de sucesso de backup realizado |                                                                                                      |
 | Resultado:           | Passou                    |                                                                                                                                    
@@ -109,10 +109,10 @@ ________________________________________________________________________________
 | Abrir aba de configurações   |Corretor deve visualizar botão de backup e restore| X |   |
 | Pressionar "backup" | Corretor deve receber mensagem de atenção para verificar que ele tem certeza da ação e no caso positivo receber mensagem de sucesso e um arquivo com o backup é enviado por email e também é criado na aplicação.| X |   |
 ______________________________________________________________________________________________________
-| TS018-01 - Restauração do Banco de Dados|                                                                                                                                                          |
+| TS019-01 - Restauração do Banco de Dados|                                                                                                                                                          |
 |----------------------|--------------------------------------------------------------------------------------------------|
 | Nome do Teste:       |  Restaurar backup do banco de dados                                                                                                                                                   |
-| Caso de Uso testado: | RF018                                                                                                                                |
+| Caso de Uso testado: | UC019 - 2                                                                                                                             |
 | Descrição:           | Este teste será realizado manualmente a partir da execução do sistema. A tela principal de segurados deve mostrar a aba de configurações. Corretor ao clicar nesta é redirecionado a uma página com botão para efetuar restauração do banco de dados|
 | Pré-Condições:       | Existir pelo menos um corretor cadastrado e um backup já deve ter sido executado|                                                                                                          | Pós-Condições:       | Corretor deve poder visualizar a mensagem de sucesso de restauração realizada e banco de dados é restaurado a partir do último backup |                                                                                                      |
 | Resultado:           | Passou                    |                                                                                                                                    
@@ -123,22 +123,22 @@ ________________________________________________________________________________
 | Pressionar "restore" | Corretor deve receber mensagem de atenção para verificar que ele tem certeza da ação que apagará os dados atuais e os substituirá pelo do último backup e no caso positivo receber mensagem de sucesso, alterando o banco de dados.| X |   |
 __________________________________________________________
 
-| TS013-01 -  Envio de email sobre aviso de vencimentos|                                                                                                                                                          |
+| TS010-01 -  Envio de email sobre aviso de vencimentos|                                                                                                                                                          |
 |----------------------|--------------------------------------------------------------------------------------------------|
 | Nome do Teste:       | Enviar email sobre aviso de vencimentos                                                                                                                                                  |
-| Caso de Uso testado: | RF013                                                                                                                               |
+| Caso de Uso testado: | UC010 - 1                                                                                                                              |
 | Descrição:           | Este teste será realizado a partir da execução do sistema.|
 | Pré-Condições:       | Existir pelo menos um segurado com CNH cadastrada|                                                                                                          | Pós-Condições:       | Segurado poderá visualizar um email informando que sua CNH vence em 10 dias.|                                                                                                      |
-| Resultado:           | Passou                    |                                                                                                                                    
+| Resultado:           | Falhou             |                                                                                                                                    
 
 | Setup de Teste                           | Resultado Esperado   | P | F |
 |------------------------------------------|------------------------------------|---|---|
 | Segurado com CNH vencendo em 10 dias verifica email   |Email é recebido|  |X  (Rede PUCRS havia bloqueado porta do email) |
 
-| TS013-02 -  Envio de email sobre aviso de vencimentos|                                                                                                                                                          |
+| TS010-02 -  Envio de email sobre aviso de vencimentos|                                                                                                                                                          |
 |----------------------|--------------------------------------------------------------------------------------------------|
 | Nome do Teste:       | Enviar email sobre aviso de vencimentos                                                                                                                                                  |
-| Caso de Uso testado: | RF013                                                                                                                               |
+| Caso de Uso testado: | RF010                                                                                                                               |
 | Descrição:           | Este teste será realizado a partir da execução do sistema.|
 | Pré-Condições:       | Existir pelo menos um segurado com CNH cadastrada|                                                                                                          | Pós-Condições:       | Segurado poderá visualizar um email informando que sua CNH vence em 10 dias.|                                                                                                      |
 | Resultado:           | Passou                    |                                                                                                                                    
@@ -148,4 +148,19 @@ __________________________________________________________
 | Segurado com CNH vencendo em 10 dias verifica email   |Email é recebido| X |  |
 
 ________________________________________________________________________
+
+| TS007-01 - Visualização de seguros de um segurado|                                                                                                                                                          |
+|----------------------|--------------------------------------------------------------------------------------------------|
+| Nome do Teste:       | Visualizar seguros de um segurado                                                                                                                                                  |
+| Caso de Uso testado: | RF007                                                                                                                               |
+| Descrição:           | Este teste será realizado a partir da execução do sistema a partir da conta de um corretor.|
+| Pré-Condições:       | Existir pelo menos um corretor cadastrado|                                                                                                          | Pós-Condições:       | Corretor poderá visualizar todos seguros de seus segurados.|                                                                                                      |
+| Resultado:           | Passou                    |                                                                                                                                    
+
+| Setup de Teste                           | Resultado Esperado   | P | F |
+|------------------------------------------|------------------------------------|---|---|
+|Corretor faz login em sua conta  |Login realizado com sucesso| X |  |
+|Corretor abre aba seguros   |Seguros dos segurados aparece em tabela contendo todos segurados e seus respectivos seguros| X |  |
+________________________________________________________
+
 
