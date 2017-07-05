@@ -68,7 +68,7 @@ O sistema deve ser acessível via navegadores de internet.
 ### RNF002 - Acesso a recursos
 O sistema deve disponibilizar o acesso aos recursos através de APIs JSON REST.
 
-### RNF003 - Segurança### RF019 - Backup e Restauração do banco de dados
+### RNF003 - Segurança
 O corretor de seguros deve poder realizar backup dos dados presentes no banco de dados e restaurar esses dados
 futuramente
 O sistema deverá possuir níveis de segurança, configurados através de usuários e perfis.
