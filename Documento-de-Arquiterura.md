@@ -10,7 +10,7 @@ Salientamos a importância de que o projeto siga uma arquitetura de fácil compr
 Para a criação e utilização da arquitetura do sistema, assumimos que a equipe esteja em pleno conhecimento das tecnologias que serão utilizadas no projeto. Foi decidida a utilização da linguagem Java, de comum conhecimento da equipe e também pois ser melhor representada junto ao UML, que será a linguagem padrão de documentação de todo o projeto. Toda a camada transacional seguira o padrão da JTA do J2EE, sendo o armazenamento de dados feito todo utilizando um modelo relacional. O sistema tem a premissa de segurança, ou seja, todos os acessos serão mediante autenticação, existindo diversos níveis de permissões e perfis. 
 
 ## Requisitos Arquiteturais
-Os requisitos que serão utilizados para provar a arquitetura do sistema são os requisitos que envolvem as operações de _CRUD_ nas entidades básicas do sistema (Cliente, Seguro, Seguradora) RF01 até RF09, além disso, também será utilizado para comprovar arquitetura a autenticação de usuários RF11 e RF12. Os requisitos não funcionais que comprovarão a arquitetura serão RF01 até o RF03.  
+Os requisitos que serão utilizados para provar a arquitetura do sistema são os requisitos que envolvem as operações de _CRUD_ nas entidades básicas do sistema (Cliente, Seguro, Seguradora) RF01 até RF09, além disso, também será utilizado para comprovar arquitetura a autenticação de usuários RF11 e RF12. Os requisitos não funcionais que comprovarão a arquitetura serão RNF01, RNF02 e o RNF03.  
 
 Alguns das tecnologias e padrões utilizados serão:
  - [JTA Spec](http://www.oracle.com/technetwork/java/javaee/jta/index.html)
