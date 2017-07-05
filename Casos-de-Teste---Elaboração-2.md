@@ -38,6 +38,29 @@ Então uma lista contento os 2 segurados deve ser exibida
 
 ***
 
+## UC010 - Enviar email sobre aviso de vencimentos
+#### TC010-01
+Dado que existem segurados com a CNH vencendo em 10 dias  
+Quando são 00:00  
+Então o segurado recebe um email informando que sua CNH vence em 10 dias.  
+
+#### TC010-02
+Dado que existem segurados com o seguro vencendo em 10 dias  
+Quando são 00:00  
+Então o segurado recebe um email informando que seu seguro vence em 10 dias.  
+
+#### TC010-03
+Dado que nenhum segurado está com a CNH vencendo em 10 dias  
+Quando são 00:00  
+Então nenhum email é enviado pelo sistema  
+
+#### TC010-04
+Dado que nenhum segurado possui seguro vencendo em 10 dias  
+Quando são 00:00  
+Então nenhum email é enviado pelo sistema  
+
+***
+
 ## UC011 (RF011) - Autenticação corretor
 
 #### TC011-01
@@ -66,8 +89,8 @@ Então uma mensagem de erro é informada
 
 ***
 
-## UC017 - Realizar backup do banco de dados
-#### TC017-01
+## UC019.1 (RF019) - Realizar backup do banco de dados
+#### TC019.1-01
 Dado que o corretor de seguros está autenticado no sistema  
 Quando o corretor clica na aba "Configurações"  
 E clica no botão "Efetuar backup"  
@@ -75,37 +98,14 @@ Então o corretor deve receber um email com o backup dos dados.
 
 ***
 
-## UC018 - Restaurar backup do banco de dados
-#### TC018-01
+## UC019.2 (RF019) - Restaurar backup do banco de dados
+#### TC019.2-01
 Dado que o corretor de seguros está autenticado no sistema  
 Quando o corretor clica na aba "Segurança"
 E clica no botão "Restaurar backup"
 E clica no botão "Sim"  
 Então o backup dos dados é restaurado  
 E o sistema apresenta os dados do último backup  
-
-***
-
-## UC013 - Enviar email sobre aviso de vencimentos
-#### TC013-01
-Dado que existem segurados com a CNH vencendo em 10 dias  
-Quando são 00:00  
-Então o segurado recebe um email informando que sua CNH vence em 10 dias.  
-
-#### TC013-02
-Dado que existem segurados com o seguro vencendo em 10 dias  
-Quando são 00:00  
-Então o segurado recebe um email informando que seu seguro vence em 10 dias.  
-
-#### TC013-03
-Dado que nenhum segurado está com a CNH vencendo em 10 dias  
-Quando são 00:00  
-Então nenhum email é enviado pelo sistema  
-
-#### TC013-04
-Dado que nenhum segurado possui seguro vencendo em 10 dias  
-Quando são 00:00  
-Então nenhum email é enviado pelo sistema  
 
 ***
 
