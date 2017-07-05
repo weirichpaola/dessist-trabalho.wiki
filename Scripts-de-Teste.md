@@ -122,3 +122,30 @@ ________________________________________________________________________________
 | Abrir aba de configurações   |Corretor deve visualizar botão de backup e restore| X |   |
 | Pressionar "restore" | Corretor deve receber mensagem de atenção para verificar que ele tem certeza da ação que apagará os dados atuais e os substituirá pelo do último backup e no caso positivo receber mensagem de sucesso, alterando o banco de dados.| X |   |
 __________________________________________________________
+
+| TS013-01 -  Envio de email sobre aviso de vencimentos|                                                                                                                                                          |
+|----------------------|--------------------------------------------------------------------------------------------------|
+| Nome do Teste:       | Enviar email sobre aviso de vencimentos                                                                                                                                                  |
+| Caso de Uso testado: | RF013                                                                                                                               |
+| Descrição:           | Este teste será realizado a partir da execução do sistema.|
+| Pré-Condições:       | Existir pelo menos um segurado com CNH cadastrada|                                                                                                          | Pós-Condições:       | Segurado poderá visualizar um email informando que sua CNH vence em 10 dias.|                                                                                                      |
+| Resultado:           | Passou                    |                                                                                                                                    
+
+| Setup de Teste                           | Resultado Esperado   | P | F |
+|------------------------------------------|------------------------------------|---|---|
+| Segurado com CNH vencendo em 10 dias verifica email   |Email é recebido|  |X  (Rede PUCRS havia bloqueado porta do email) |
+
+| TS013-02 -  Envio de email sobre aviso de vencimentos|                                                                                                                                                          |
+|----------------------|--------------------------------------------------------------------------------------------------|
+| Nome do Teste:       | Enviar email sobre aviso de vencimentos                                                                                                                                                  |
+| Caso de Uso testado: | RF013                                                                                                                               |
+| Descrição:           | Este teste será realizado a partir da execução do sistema.|
+| Pré-Condições:       | Existir pelo menos um segurado com CNH cadastrada|                                                                                                          | Pós-Condições:       | Segurado poderá visualizar um email informando que sua CNH vence em 10 dias.|                                                                                                      |
+| Resultado:           | Passou                    |                                                                                                                                    
+
+| Setup de Teste                           | Resultado Esperado   | P | F |
+|------------------------------------------|------------------------------------|---|---|
+| Segurado com CNH vencendo em 10 dias verifica email   |Email é recebido| X |  |
+
+________________________________________________________________________
+
