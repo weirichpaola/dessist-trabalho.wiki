@@ -1,33 +1,90 @@
+## UC01 (RF001) - Criar Segurado
+
+#### TC001-01
+Dado que o segurado X não está registrado no sistema    
+Quando o corretor de seguros clica em "Criar segurado"
+E preenche os dados do segurado corretamente
+Então o corretor receber uma mensagem de sucesso
+
+#### TC001-02
+Dado que o segurado X já está cadastrado no sistema    
+Quando o corretor de seguros clica em "Criar segurado"  
+E preenche os dados do segurado repetindo o CPF de algum já cadastrado
+Então o corretor deve ver a mensagem de erro "Segurado já cadastrado".  
+
+
+***
+
+## UC02 (RF002) - Visualizar Segurado
+
+#### TC002-01
+Dado que o segurado X já está registrado  
+Quando o corretor seleciona o segurado X e clica em "Editar" 
+Então os dados do segurado X devem ser mostrados ao corretor 
+
+***
+
+## UC06 (RF006) - Criar Seguro
+
+#### TC006-01
+Dado que o segurado X já está cadastrado no sistema  
+Quando o corretor pesquisa pelo CPF do segurado X  
+Então uma lista com o segurado X presente deve ser mostrada
+
+#### TC006-02
+Dado que existem 2 segurados com o mesmo nome  
+Quando o corretor pesquisa pelo nome do segurado  
+Então uma lista contento os 2 segurados deve ser exibida  
+
+***
+
+## UC011 (RF011) - Autenticação corretor
+
+#### TC011-01
+Dado que o corretor possui login no sistema  
+Quando o corretor informa o login e a senha e clicar "Entrar"
+Então ele é redirecionado para a área do corretor  
+
+#### TC011-02
+Dado que o corretor não possui login no sistema  
+Quando ele informa login ou senha inválidos e clicar "Entrar"
+Então uma mensagem de erro é informada
+
+***
+
+## UC012 (RF012) - Autenticação do segurado
+
+#### TC012-01
+Dado que o segurado possui login no sistema  
+Quando o segurado informa o login e senha  e clicar "Entrar"
+Então o ele é redirecionado para a área do segurado
+
+#### TC012-02
+Dado que o um usuário possui login no sistema  
+Quando ele informa o login ou a senha incorreta e clicar "Entrar"
+Então uma mensagem de erro é informada  
+
+***
+
 ## UC017 - Realizar backup do banco de dados
 #### TC017-01
 Dado que o corretor de seguros está autenticado no sistema  
-Quando o corretor clica na aba "Segurança"  
-E clica no botão "Realizar backup"  
+Quando o corretor clica na aba "Configurações"  
+E clica no botão "Efetuar backup"  
 Então o corretor deve receber um email com o backup dos dados.  
 
-#### TC017-01
-Dado que o corretor de seguros está autenticado no sistema  
-Quando o corretor clica na aba "Segurança"  
-E clica no botão "Realizar backup"  
-E ocorre uma falha  
-Então a mensagem de erro "Ops, falha ao realizar backup" é mostrada  
+***
 
 ## UC018 - Restaurar backup do banco de dados
 #### TC018-01
 Dado que o corretor de seguros está autenticado no sistema  
-Quando o corretor clica na aba "Segurança"  
-E faz upload de um arquivo valido  
-E clica no botão "Restaurar backup"  
+Quando o corretor clica na aba "Segurança"
+E clica no botão "Restaurar backup"
+E clica no botão "Sim"  
 Então o backup dos dados é restaurado  
 E o sistema apresenta os dados do último backup  
 
-#### TC018-02
-Dado que o corretor de seguros está autenticado no sistema  
-Quando o corretor clica na aba "Segurança"  
-E faz upload de um arquivo invalido  
-E clica no botão "Restaurar backup"  
-Então o backup dos dados não é restaurado  
-E o sistema apresenta os mesmo dados anteriores  
+***
 
 ## UC013 - Enviar email sobre aviso de vencimentos
 #### TC013-01
@@ -49,6 +106,8 @@ Então nenhum email é enviado pelo sistema
 Dado que nenhum segurado possui seguro vencendo em 10 dias  
 Quando são 00:00  
 Então nenhum email é enviado pelo sistema  
+
+***
 
 ## UC007 - Visualizar seguros de um segurado
 
