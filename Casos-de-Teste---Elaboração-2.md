@@ -24,17 +24,71 @@ Então os dados do segurado X devem ser mostrados ao corretor
 
 ***
 
+## UC03-1 (RF003) -  Buscar Segurados
+#### TC003-01
+Dado que o segurado "Pedro" já está cadastrado no sistema 
+Quando o corretor pesquisa pelo CPF do segurado "Pedro" 
+Então uma lista com o segurado "Pedro" presente deve ser mostrada 
+
+Dado que existem 2 segurados com o nome "Pedro" 
+Quando o corretor pesquisa pelo nome do segurado 
+Então uma lista contento os 2 segurados deve ser exibida 
+
+***
+
+## UC04-1 (RF004) - Remover segurado
+
+#### TC004-01
+Dado que o segurado "João" já está cadastrado no sistema 
+E o corretor está visualizando os dados do segurado "João" 
+Quando o corretor clica no botão "deletar" 
+Então o segurado "João" não pode mais ser encontrado em pesquisas 
+E o segurado "João" pode ser encontrado na área de ex-segurados 
+
+***
+
+## UC05-1 (RF005) - Atualizar segurado
+#### TC005-01
+Dado que o segurado "João" já está cadastrado no sistema 
+Quando o corretor clica em "Editar" no segurado "João" 
+Então é possível editar os dados cadastrais do cliente 
+
+***
+
+
+
+***
+
 ## UC06 (RF006) - Criar Seguro
 
 #### TC006-01
-Dado que o segurado X já está cadastrado no sistema  
-Quando o corretor pesquisa pelo CPF do segurado X  
-Então uma lista com o segurado X presente deve ser mostrada
+Dado que o segurado "Pedro" já está cadastrado no sistema  
+Quando o corretor clica na aba "Seguros"
+E o corretor cria "Adicionar Seguro"
+E o corretor associa o seguro ao segurado "Pedro"
+Então ao acessar o perfil do segurado "Pedro" seus seguros devem ser exibidos
 
 #### TC006-02
-Dado que existem 2 segurados com o mesmo nome  
-Quando o corretor pesquisa pelo nome do segurado  
-Então uma lista contento os 2 segurados deve ser exibida  
+Dado que não existe um segurado "Baliji" cadastrado  
+Quando o corretor clica na aba "Seguros"
+E o corretor cria "Adicionar Seguro"
+E o corretor associa o seguro ao segurado "Balaji" 
+Então a mensagem "Erro ao criar novo seguro" é exibida
+
+***
+
+## UC007 - Visualizar seguros de um segurado
+
+#### TC007-01
+Dado que segurado X possui seguros  
+Quando o segurado X está na página de Seguros  
+Então uma lista com todos os seus seguros ativos é mostrada  
+E ao clicar em um seguros os dados são visualizados  
+
+#### TC007-02
+Dado que segurado X possui não seguros ativos  
+Quando o segurado X está na página de Seguros  
+Então uma lista vazia é mostrada  
 
 ***
 
@@ -109,15 +163,3 @@ E o sistema apresenta os dados do último backup
 
 ***
 
-## UC007 - Visualizar seguros de um segurado
-
-#### TC007-01
-Dado que segurado X possui seguros  
-Quando o segurado X está na página de Seguros  
-Então uma lista com todos os seus seguros ativos é mostrada  
-E ao clicar em um seguros os dados são visualizados  
-
-#### TC007-02
-Dado que segurado X possui não seguros ativos  
-Quando o segurado X está na página de Seguros  
-Então uma lista vazia é mostrada  
