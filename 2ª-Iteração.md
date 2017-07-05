@@ -4,6 +4,7 @@
 * [Especificação dos Requisitos do Sistema](Especificação-dos-Requisitos-do-Sistema---Elaboração-2)
 * [Especificação de casos de uso](Especificação-dos-casos-de-uso---histórias-de-usuário---Elaboração-2)
 * [Diagrama de Casos de Uso](Diagrama-de-Casos-de-Uso)
+* [Documento de Arquitetura](Documento-de-Arquiterura)
 * [Glossário](Glossário)
 * [Riscos](Riscos---Elaboração-2)
 * [Casos de Teste](Casos-de-Teste---Elaboração-2)
