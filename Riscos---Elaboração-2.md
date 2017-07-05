@@ -1,10 +1,12 @@
 1. Mudanças no escopo do projeto
 * Abordagem: aplicar a mudança e realizar replanejamento.
 * Probabilidade: Baixa
+* Responsável: Gerente
 
 2. Não atingir expectativa do cliente
 * Abordagem: Interagir com o cliente para minimizar ao máximo o risco e definir as expectativas.
 * Probablidade: Alta
+* Responsável: Gerente e Analista
 
 ## Riscos Resolvidos:
 
