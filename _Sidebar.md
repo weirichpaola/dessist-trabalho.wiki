@@ -1,4 +1,4 @@
-** Elabotração - 2ª Iteração **  
+**Elabotração - 2ª Iteração**  
 * [Plano de Projeto](Plano-de-Projeto)
 * [Plano de Iteração](Plano-de-Iteração--Elaboração-Parte-2)
 * [Especificação dos Requisitos do Sistema](Especificação-dos-Requisitos-do-Sistema---Elaboração-2)
