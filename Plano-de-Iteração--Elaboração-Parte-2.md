@@ -18,7 +18,7 @@ Durante as duas iterações do segundo processo de _Elaboração_ (Marco 3) espe
 ## Avaliação (pós-iteração)
 |**Alvo**|**Data**|**Participantes**|**Status do projeto**| 
 |---|---|---|---|
-|Toda fase de Elaboração|04/07|Analista, Arquiteto, Gerente de Projeto|(a ser avaliado)|
+|Toda fase de Elaboração|04/07|Analista, Arquiteto, Gerente de Projeto|Arquiterura Entregue|
 
 
 
