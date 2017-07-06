@@ -9,7 +9,7 @@
 * [Riscos](Riscos---Elaboração-2)
 * [Casos de Teste](Casos-de-Teste---Elaboração-2)
 * [Script de Testes](https://github.com/weirichpaola/dessist-trabalho/wiki/Scripts-de-Teste-E-Logs-de-Teste)
-* [Log de Testes](https://github.com/weirichpaola/dessist-trabalho/wiki/Scripts-de-Teste-E-Logs-de-Teste#logs
+* [Log de Testes](https://github.com/weirichpaola/dessist-trabalho/wiki/Scripts-de-Teste-E-Logs-de-Teste#logs)
 
 **Iniciação**  
 * [Documento de Visão](Documento-de-Visão)  
